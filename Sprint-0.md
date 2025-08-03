@@ -4,6 +4,13 @@
 Día a día, la Escuela de Ciencias Aplicadas e Ingeniería de la Universidad EAFIT recibe solicitudes académicas que esperan ser atendidas por el área correspondiente. Sin embargo, el proceso se encuentra actualmente saturado, ya que solo una persona fue designada para gestionar todas las solicitudes. Como solución, proponemos implementar un software de triaje con un chatbot incorporado que realice seguimiento personalizado a cada petición y responda, de manera confiable y eficiente, las dudas más comunes de los usuarios.
 
 ### 1. 1. 2. Personas y roles del proyecto
+| Integrante | Rol | Correo Institucional |
+|--------------|--------------|--------------|
+| Sebastián Giraldo Álvarez | Programador / Tester | sgiraldoa7@eafit.edu.co |
+| Santiago Sánchez Carvajal | ScrumMaster / Programador | ssanchezc5@eafit.edu.co |
+| Maximiliano Sánchez Lara | Arquitecto / Programador | msanchezl2@eafit.edu.co |
+| Samuel Veléz Gaviria | Programador / Tester | svelezg8@eafit.edu.co |
+| Kenia Margarita Toscano Vásquez | UX | kmtoscanov@eafit.edu.co |
 
 ### 1. 1. 3. Público objetivo y contexto
 
