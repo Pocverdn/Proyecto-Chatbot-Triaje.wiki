@@ -1,6 +1,7 @@
 # 1. Definición del Producto:
 ## 1. 1. Generalidades del Proyecto
 ### 1. 1. 1. Descripción del problema y su solución software
+Día a día la escuela de ciencias aplicadas e ingeniería de la Universidad EAFIT recibe solicitudes académicas a espera de ser atendidas por el área encargada respectiva, sin embargo el proceso actualmente se encuentra saturado debido a que una sola persona fue designada para la gestión de todas las solicitudes; Nuestra propuesta para optimizar el sistema de gestión de solicitudes es un software de triaje con chatbot incorporado que acompañe de forma personalizada cada petición de cada miembro de la comunidad eafitense.
 
 ### 1. 1. 2. Personas y roles del proyecto
 
