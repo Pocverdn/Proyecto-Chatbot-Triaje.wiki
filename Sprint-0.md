@@ -1,7 +1,7 @@
 # 1. Definición del Producto:
 ## 1. 1. Generalidades del Proyecto
 ### 1. 1. 1. Descripción del problema y su solución software
-Día a día la escuela de ciencias aplicadas e ingeniería de la Universidad EAFIT recibe solicitudes académicas a espera de ser atendidas por el área encargada respectiva, sin embargo el proceso actualmente se encuentra saturado debido a que una sola persona fue designada para la gestión de todas las solicitudes; Nuestra propuesta para optimizar el sistema de gestión de solicitudes es un software de triaje con chatbot incorporado que realice seguimiento de forma personalizada a cada petición y responda las dudas más comunes que puedan surgir al usuario de forma confiable y eficiente.
+Día a día, la Escuela de Ciencias Aplicadas e Ingeniería de la Universidad EAFIT recibe solicitudes académicas que esperan ser atendidas por el área correspondiente. Sin embargo, el proceso se encuentra actualmente saturado, ya que solo una persona fue designada para gestionar todas las solicitudes. Como solución, proponemos implementar un software de triaje con un chatbot incorporado que realice seguimiento personalizado a cada petición y responda, de manera confiable y eficiente, las dudas más comunes de los usuarios.
 
 ### 1. 1. 2. Personas y roles del proyecto
 
