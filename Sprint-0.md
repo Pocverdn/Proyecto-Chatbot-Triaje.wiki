@@ -61,7 +61,26 @@ Día a día, la Escuela de Ciencias Aplicadas e Ingeniería de la Universidad EA
 <img width="762" height="492" alt="Untitled Diagram drawio" src="https://github.com/user-attachments/assets/b28b15ec-988e-4986-ab86-f2b21898cc4d" />
 
 ## 2. 4. Descripción de los componentes
-
+Route 53:
+Servicio de DNS (Sistema de Nombres de Dominio) de AWS que se encarga de dirigir el tráfico entrante a los recursos apropiados. En esta arquitectura, Route 53 gestiona el dominio y enruta las solicitudes al API Gateway, asegurando alta disponibilidad y resolución rápida de nombres.
+#
+API Gateway:
+Punto de entrada principal para las solicitudes externas (HTTP). Recibe las peticiones desde los clientes y las redirige a los servicios backend. Permite controlar el acceso, aplicar validaciones, limitar el tráfico y gestionar versiones de las APIs. Puede funcionar de forma síncrona o asincrónica.
+#
+Certificate Manager:
+Servicio que gestiona y proporciona certificados SSL/TLS para habilitar la comunicación segura (HTTPS). Se integra automáticamente con otros servicios como API Gateway y ELB, garantizando que el tráfico esté cifrado y sea confiable.
+#
+Batch:
+Servicio de procesamiento por lotes que permite ejecutar tareas de forma eficiente en contenedores gestionados o nodos EC2. Se utiliza para procesar cargas de trabajo pesadas o en segundo plano sin saturar la capa de API, escalando automáticamente según la demanda.
+#
+Nodos/Nodes:
+Instancias de cómputo (EC2 u otros recursos) que ejecutan las tareas asignadas por AWS Batch. Estos nodos pueden escalar automáticamente según la cantidad de trabajos pendientes y pueden estar configurados para tareas específicas de procesamiento intensivo.
+#
+Dynamo DB:
+Base de datos NoSQL completamente gestionada que se utiliza para almacenar de forma rápida y confiable el estado de las tareas, resultados procesados o información de control. Es altamente escalable y adecuada para arquitecturas orientadas a eventos o microservicios.
+#
+Elastic load balancer(ELB):
+Balanceador de carga que distribuye el tráfico de red de manera uniforme entre múltiples nodos o servicios backend. Asegura alta disponibilidad, tolerancia a fallos y escalabilidad de la arquitectura, especialmente cuando se conectan servicios que procesan peticiones de forma directa.
 ## 2. 5. Diagrama de componentes del sistema
 <img width="1721" height="1131" alt="Diagrama_arquitectura drawio" src="https://github.com/user-attachments/assets/89201dfb-d6a1-440a-83dd-57915bbfb2a8" />
 
