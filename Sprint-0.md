@@ -77,8 +77,14 @@ Día a día, la Escuela de Ciencias Aplicadas e Ingeniería de la Universidad EA
 
 ## 1. 2. Determinación de necesidades
 ### 1. 2. 1. Requisitos funcionales
+Backlog: https://github.com/users/Pocverdn/projects/9/views/1
 
 ### 1. 2. 2. Exploración de antecedentes
+En la brusquedad de programas parecidos encontramos:
+Programas de third party que se podian poner embed en paginas ya existentes.
+Que solucionaban 85% de las dudas de atención al cliente.
+Con la capacidad de redirigir preguntas.
+Con (supuestamente) servicio disponible las 24 horas.
 
 ## 1. 3. User Story Mapping y Backlog del Producto
 ### 1. 3. 1. Story Mapping
