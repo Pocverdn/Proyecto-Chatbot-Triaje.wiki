@@ -22,7 +22,7 @@ Día a día, la Escuela de Ciencias Aplicadas e Ingeniería de la Universidad EA
 
 * Gestor de solicitudes: Persona encargada actualmente de procesar las solicitudes. Con el nuevo sistema, se apoya en el software para clasificación automática y seguimiento. Consulta el panel de solicitudes triadas, responde manualmente solicitudes especiales y revisa métricas del sistema.
 
-* 
+* Área de TI: Encargada del mantenimiento e integración del sistema con la infraestructura institucional. Realiza soporte técnico, actualizaciones y control de acceso al sistema.
 
 ### 1. 1. 4. Descripción del proceso de interacción
 
