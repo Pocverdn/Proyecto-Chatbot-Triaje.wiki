@@ -16,6 +16,14 @@ Día a día, la Escuela de Ciencias Aplicadas e Ingeniería de la Universidad EA
 
 <img width="1004" height="613" alt="image" src="https://github.com/user-attachments/assets/8d740f70-0a1f-481a-898a-e32e3565ab42" />
 
+* Eafitense: Usuarios principales del sistema. Registran solicitudes académicas, hacen consultas frecuentes y reciben seguimiento automatizado por parte del chatbot. Envían solicitudes, hacen preguntas al chatbot, reciben respuestas y seguimiento.
+
+* Jefe de pregrado: Personal docente o administrativo que puede requerir canalización de solicitudes o consultar el estado de procesos académicos. Envían solicitudes o revisan el estado de las mismas.
+
+* Gestor de solicitudes: Persona encargada actualmente de procesar las solicitudes. Con el nuevo sistema, se apoya en el software para clasificación automática y seguimiento. Consulta el panel de solicitudes triadas, responde manualmente solicitudes especiales y revisa métricas del sistema.
+
+* 
+
 ### 1. 1. 4. Descripción del proceso de interacción
 
 **Eafitense:**
