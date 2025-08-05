@@ -14,8 +14,7 @@ Día a día, la Escuela de Ciencias Aplicadas e Ingeniería de la Universidad EA
 
 ### 1. 1. 3. Público objetivo y contexto
 
-<img width="1420" height="883" alt="image" src="https://github.com/user-attachments/assets/ad7a5e95-c81e-4fce-be84-916a1b15cd0a" />
-
+<img width="1004" height="613" alt="image" src="https://github.com/user-attachments/assets/8d740f70-0a1f-481a-898a-e32e3565ab42" />
 
 ### 1. 1. 4. Descripción del proceso de interacción
 
