@@ -20,6 +20,25 @@ Día a día, la Escuela de Ciencias Aplicadas e Ingeniería de la Universidad EA
 
 ### 1. 1. 5. Glosario de términos
 
+Chatbot: Programa de inteligencia artificial que simula una conversación con el usuario, ofreciendo asistencia automática para resolver dudas frecuentes o guiar en procesos.
+Solicitud Académica: Petición realizada por un estudiante, profesor o personal académico para realizar un trámite o requerimiento dentro de la institución.
+Triaje: Proceso automatizado de clasificación de solicitudes según su tipo, urgencia o prioridad, para optimizar la atención.
+Usuario Final: Persona que interactúa directamente con el sistema (estudiantes, profesores, gestores).
+Gestor de Solicitudes: Persona encargada de atender y responder las solicitudes que no puedan ser resueltas automáticamente por el sistema.
+Bandeja de Entrada: Sección del sistema donde el gestor visualiza y organiza las solicitudes recibidas.
+Base de Datos: Conjunto de información estructurada donde se almacenan solicitudes, respuestas, usuarios y estados.
+Autenticación: Proceso por el cual se verifica la identidad del usuario para permitirle el acceso al sistema.
+Interfaz de Usuario (UI): Parte visible del sistema que permite al usuario interactuar con las funciones del software.
+Notificación: Mensaje automático enviado al usuario para informarle sobre el estado o avance de su solicitud.
+Seguimiento: Función del sistema que permite monitorear en tiempo real el estado y evolución de una solicitud.
+Prioridad: Nivel de urgencia asignado a una solicitud, que influye en el orden de atención.
+Panel Administrativo: Módulo del sistema destinado al personal gestor para administrar solicitudes, responderlas y generar reportes.
+Escalada: Acción de derivar una solicitud a un nivel superior o a otra dependencia cuando no puede ser resuelta en el nivel actual.
+Sistema Académico: Plataforma institucional que gestiona la información académica del estudiante (matrículas, notas, historial, etc.).
+Correo Institucional: Medio oficial por el cual el sistema comunica estados y respuestas a los usuarios.
+Métrica de Desempeño: Indicador que mide la eficiencia del sistema (por ejemplo, tiempo promedio de respuesta, número de solicitudes resueltas, etc.).
+
+
 ## 1. 2. Determinación de necesidades
 ### 1. 2. 1. Requisitos funcionales
 
