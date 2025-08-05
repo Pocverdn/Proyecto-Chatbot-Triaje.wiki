@@ -83,7 +83,7 @@ Día a día, la Escuela de Ciencias Aplicadas e Ingeniería de la Universidad EA
 ## 2. 1. Alcance
 
 ## 2. 2. Dimensiones del sistema y Requisitos no funcionales
-* El sistema debe escalar automáticamente los recursos de computación utilizando AWS Batch en respuesta a la demanda de carga de trabajo.
+
 * La latencia de extremo a extremo para el procesamiento de trabajos debe ser aceptable dentro de una ventana de 1 a 3 minutos bajo carga normal.
 * El sistema debe manejar miles de solicitudes por día sin degradación en la capacidad de respuesta.
 * La computación por lotes debe priorizar las instancias Spot para minimizar los costos de procesamiento.
