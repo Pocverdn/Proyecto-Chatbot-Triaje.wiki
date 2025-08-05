@@ -80,18 +80,111 @@ Día a día, la Escuela de Ciencias Aplicadas e Ingeniería de la Universidad EA
 Backlog: https://github.com/users/Pocverdn/projects/9/views/1
 
 ### 1. 2. 2. Exploración de antecedentes
-En la brusquedad de programas parecidos encontramos:
-Programas de third party que se podian poner embed en paginas ya existentes.
-
-Que solucionaban 85% de las dudas de atención al cliente.
-
-Con la capacidad de redirigir preguntas.
-
-Con (supuestamente) servicio disponible las 24 horas.
+En la busquedad de programas parecidos encontramos:
+Programas de third party que se podian poner embed en paginas ya existentes. Estos solucionaban 85% de las dudas de atención al cliente y de redirigir preguntas con servicio disponible las 24 horas.
 
 Algunos de estos ya vienen con un sistema de triaje integrado, y otros se pueden integrar a triajes existentes.
 
 Los triajes que podemos encontrar tienen la capacidad de manejar varios niveles, mandan notificaciones cuando un problema pasa de un nivel a otro y tienen settings que hacen que solo ciertos empleados puedan ver una parte del triaje.
+
+
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/pocte/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/pocte/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\,";
+	mso-displayed-thousand-separator:"\.";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl63
+	{font-size:14.0pt;
+	font-weight:700;
+	font-family:"Calibri Light", sans-serif;
+	mso-font-charset:0;
+	text-align:left;
+	border:.5pt solid windowtext;
+	white-space:normal;}
+.xl64
+	{font-size:14.0pt;
+	font-weight:700;
+	font-family:"Calibri Light", sans-serif;
+	mso-font-charset:0;
+	border:.5pt solid windowtext;}
+.xl65
+	{font-family:"Calibri Light", sans-serif;
+	mso-font-charset:0;
+	text-align:left;
+	vertical-align:top;
+	border:.5pt solid windowtext;
+	white-space:normal;}
+.xl66
+	{font-family:"Calibri Light", sans-serif;
+	mso-font-charset:0;
+	text-align:left;
+	vertical-align:top;
+	border:.5pt solid windowtext;}
+-->
+</style>
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+Criterios | Ada | SnapEngage | Zendesk | OpenAI | HubSpot
+-- | -- | -- | -- | -- | --
+Funcionalidad | Gestión   de reservas, agenda, recordatorios, integración con calendarios. | Se   puede conectar a bases de datos desde repositorios | brinda   servicios al cliente y recolecta informacion en la nube | resuelve   dudas con informacion que se encuentra en la red | chatbot   de servicio al cliente, ventas, publicidad y ecommerce
+UX | Interfaz   amigable,  fácil de aprender. | Intuitiva | Limpia y   funcional | sencilla,   Texto, audios, imágenes | Moderna   e intuitiva
+Tecnologias | Web   app + móvil, integración con Google Calendar | Integracion del chat   bot a sistemas existentes | Nube, IA generativa,   Angular | Azure,   cosmos DB, React JS, NLP | IA,   Chatbots y flujos
+Modelo de Negocio | Cobro por uso | Cobro por uso | Subcripcion,   gratis | Workload,   Pays as you go | Suscripciones   con diferentes niveles de acceso
+Seguridad | Cifrado   estándar, gestión segura de citas e info. personal. | se puede limitar al   acceso a lo que tiene la IA | Encriptacion en la   nube y SDLC | HTTPS,   User Auth(Auth0),SSO,MFA | Autenticacion   de dos factores y cifrado de los datos
+Rendimiento | 84%   bien, aunque puede fallar en operaciones complejas. | 84%   bien, aunque puede fallar en operaciones complejas. | atiende   a 200mil clientes en total y 500mil simulteaneos | Rapido,   eficiente pero alto costo | Carga   rapida y alta disponibilidad
+
+
+
+</body>
+
+</html>
+
 
 ## 1. 3. User Story Mapping y Backlog del Producto
 ### 1. 3. 1. Story Mapping
