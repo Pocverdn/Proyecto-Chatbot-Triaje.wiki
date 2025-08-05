@@ -96,9 +96,17 @@ Los triajes que podemos encontrar tienen la capacidad de manejar varios niveles,
 ## 1. 3. User Story Mapping y Backlog del Producto
 ### 1. 3. 1. Story Mapping
 
+<img width="1682" height="746" alt="image" src="https://github.com/user-attachments/assets/7e396670-34cc-4e48-8d81-27c18c4efdf8" />
+
+### https://miro.com/app/board/uXjVJYeyxko=
+
 ### 1. 3. 2. Backlog
 
+### https://github.com/users/Pocverdn/projects/9/views/1
+
 ### 1. 3. 3. Sprint 1 Planning
+
+### https://github.com/users/Pocverdn/projects/9/views/1
 
 # 2. Diseño de la Arquitectura
 ## 2. 1. Alcance
