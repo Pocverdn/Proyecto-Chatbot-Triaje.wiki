@@ -203,47 +203,52 @@ Rendimiento | 84%   bien, aunque puede fallar en operaciones complejas. | 84%   
 
 # 2. Diseño de la Arquitectura
 ## 2. 1. Alcance
+Carga regular (plana):
+6 mensajes por semana (promedio)
+24 mensajes al mes
+
+A lo largo de ~8-10 semanas del semestre.
+#
+Carga pico (inicio y fin de semestre):
+* 30–50 mensajes por semana
+* Por un periodo de 2–3 semanas (al inicio y final de cada semestre)
+
+
 
 ## 2. 2. Dimensiones del sistema y Requisitos no funcionales
 
 * La latencia de extremo a extremo para el procesamiento de trabajos debe ser aceptable dentro de una ventana de 1 a 3 minutos bajo carga normal.
-* El sistema debe manejar miles de solicitudes por día sin degradación en la capacidad de respuesta.
-* La computación por lotes debe priorizar las instancias Spot para minimizar los costos de procesamiento.
+* El sistema debe manejar decenas de solicitudes por semana sin degradación en la capacidad de respuesta.\
 * Los costos de computación inactivos deben ser minimizados.
 * Solo los servicios esenciales deben estar siempre en funcionamiento.
-* Los servicios solo para administradores deben estar aislados mediante políticas de IAM o tokens de acceso limitados.
-* Cada trabajo de trabajador debe ejecutarse en un entorno de computación aislado con permisos de IAM restringidos.
-* Cada servicio (API, autenticación, procesamiento) debe estar aislado y ser desplegable de forma independiente (por ejemplo, utilizando contenedores o paquetes sin servidor).
-* Todo acceso a datos y procesamiento de trabajos debe ser registrado con marcas de tiempo y contexto de usuario/servicio.
-* El sistema debe soportar entornos de preparación con servicios de Batch/Lambda simulados para pruebas de integración.
+* Los servicios solo para administradores deben estar aislados.
+* Cada servicio (API, autenticación, procesamiento) debe estar aislado y ser desplegable de forma independiente.
 * El sistema debe soportar conexiones https de punto a punto.
 
 ## 2. 3. Modelado del dominio
 <img width="762" height="492" alt="Untitled Diagram drawio" src="https://github.com/user-attachments/assets/b28b15ec-988e-4986-ab86-f2b21898cc4d" />
 
 ## 2. 4. Descripción de los componentes
-Route 53:
-Servicio de DNS (Sistema de Nombres de Dominio) de AWS que se encarga de dirigir el tráfico entrante a los recursos apropiados. En esta arquitectura, Route 53 gestiona el dominio y enruta las solicitudes al API Gateway, asegurando alta disponibilidad y resolución rápida de nombres.
+Power Pages:
+Plataforma low-code para crear portales web donde los usuarios interactúan con el sistema, por ejemplo, para consultar políticas o cargar documentos.
 #
-API Gateway:
-Punto de entrada principal para las solicitudes externas (HTTP). Recibe las peticiones desde los clientes y las redirige a los servicios backend. Permite controlar el acceso, aplicar validaciones, limitar el tráfico y gestionar versiones de las APIs. Puede funcionar de forma síncrona o asincrónica.
+Power Automate:
+Motor de automatización que coordina flujos entre servicios, como extraer texto, llamar a OpenAI y almacenar resultados.
 #
-Certificate Manager:
-Servicio que gestiona y proporciona certificados SSL/TLS para habilitar la comunicación segura (HTTPS). Se integra automáticamente con otros servicios como API Gateway y ELB, garantizando que el tráfico esté cifrado y sea confiable.
+Blob Storage:
+Almacén en la nube donde se guardan archivos no estructurados como documentos PDF o imágenes subidas por los usuarios.
 #
-Batch:
-Servicio de procesamiento por lotes que permite ejecutar tareas de forma eficiente en contenedores gestionados o nodos EC2. Se utiliza para procesar cargas de trabajo pesadas o en segundo plano sin saturar la capa de API, escalando automáticamente según la demanda.
+Cosmos DB:
+Base de datos NoSQL donde se almacenan los embeddings y metadatos para consultas rápidas y escalables por parte del chatbot.
 #
-Nodos/Nodes:
-Instancias de cómputo (EC2 u otros recursos) que ejecutan las tareas asignadas por AWS Batch. Estos nodos pueden escalar automáticamente según la cantidad de trabajos pendientes y pueden estar configurados para tareas específicas de procesamiento intensivo.
+Instance:
+Servicio que ejecuta lógica personalizada (como una Azure Function, pero con mas memoria y especificaciones) para hacer hosting del modelo.
 #
-Dynamo DB:
-Base de datos NoSQL completamente gestionada que se utiliza para almacenar de forma rápida y confiable el estado de las tareas, resultados procesados o información de control. Es altamente escalable y adecuada para arquitecturas orientadas a eventos o microservicios.
-#
-Elastic load balancer(ELB):
-Balanceador de carga que distribuye el tráfico de red de manera uniforme entre múltiples nodos o servicios backend. Asegura alta disponibilidad, tolerancia a fallos y escalabilidad de la arquitectura, especialmente cuando se conectan servicios que procesan peticiones de forma directa.
+Power BI:
+Herramienta de visualización que presenta métricas sobre el uso del sistema, análisis de consultas y rendimiento del chatbot.
 ## 2. 5. Diagrama de componentes del sistema
-<img width="1721" height="1131" alt="Diagrama_arquitectura drawio" src="https://github.com/user-attachments/assets/89201dfb-d6a1-440a-83dd-57915bbfb2a8" />
+<img width="541" height="491" alt="Untitled Diagram drawio (1)" src="https://github.com/user-attachments/assets/cb5dd5e6-e092-47f9-9c8a-a445bd52077c" />
+
 
 # 3. Diseño de Interfaces
 ## 3. 1. Prototipo
