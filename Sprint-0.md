@@ -210,8 +210,8 @@ Carga regular (plana):
 A lo largo de ~8-10 semanas del semestre.
 #
 Carga pico (inicio y fin de semestre):
-* 30–50 mensajes por semana
-* Por un periodo de 2–3 semanas (al inicio y final de cada semestre)
+30–50 mensajes por semana
+Por un periodo de 2–3 semanas (al inicio y final de cada semestre)
 
 
 
