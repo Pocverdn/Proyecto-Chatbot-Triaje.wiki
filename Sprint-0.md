@@ -82,9 +82,16 @@ Backlog: https://github.com/users/Pocverdn/projects/9/views/1
 ### 1. 2. 2. Exploración de antecedentes
 En la brusquedad de programas parecidos encontramos:
 Programas de third party que se podian poner embed en paginas ya existentes.
+
 Que solucionaban 85% de las dudas de atención al cliente.
+
 Con la capacidad de redirigir preguntas.
+
 Con (supuestamente) servicio disponible las 24 horas.
+
+Algunos de estos ya vienen con un sistema de triaje integrado, y otros se pueden integrar a triajes existentes.
+
+Los triajes que podemos encontrar tienen la capacidad de manejar varios niveles, mandan notificaciones cuando un problema pasa de un nivel a otro y tienen settings que hacen que solo ciertos empleados puedan ver una parte del triaje.
 
 ## 1. 3. User Story Mapping y Backlog del Producto
 ### 1. 3. 1. Story Mapping
