@@ -247,5 +247,21 @@ Balanceador de carga que distribuye el tráfico de red de manera uniforme entre 
 
 # 3. Diseño de Interfaces
 ## 3. 1. Prototipo
+## Vista Usuario 
+<img width="1383" height="801" alt="image" src="https://github.com/user-attachments/assets/56a7d333-493b-4b96-9374-cb63ad04d651" />
+<img width="1317" height="784" alt="image" src="https://github.com/user-attachments/assets/fc5270c5-40d1-42c5-8715-f2ac58ef1502" />
+<img width="1268" height="800" alt="image" src="https://github.com/user-attachments/assets/c7951824-b222-4a50-9b7b-7f6aee61014d" />
+<img width="1350" height="792" alt="image" src="https://github.com/user-attachments/assets/760cc931-bcad-47ef-8edc-fb056e1e4d15" />
+
+## Vista Administrador
+<img width="1415" height="797" alt="image" src="https://github.com/user-attachments/assets/58aead2c-3cdc-421b-978b-8afe5204cac6" />
+<img width="1393" height="787" alt="image" src="https://github.com/user-attachments/assets/a7e90fdf-690b-4bc0-8a97-7e8888c4cd9e" />
+
 
 ## 3. 2. Prueba de prototipo
+
+##Prueba de usuario 
+lo pueden encontrar en el siguiente link: https://youtu.be/B2JsQVSXkMI  
+
+## Prueba de Administrador 
+Lo pueden encontrar en el siguiente link: https://youtu.be/0aBN3bCZikY
