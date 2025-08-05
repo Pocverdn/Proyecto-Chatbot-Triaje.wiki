@@ -265,3 +265,14 @@ lo pueden encontrar en el siguiente link: https://youtu.be/B2JsQVSXkMI
 
 ## Prueba de Administrador 
 Lo pueden encontrar en el siguiente link: https://youtu.be/0aBN3bCZikY
+
+
+Con fecha 04/08/2025  se confirma que el usuario ha revisado y aprobado el mockup correspondiente a la vista de Análisis detallados semanalmente dentro del sistema de atención automatizada para estudiantes.
+
+El diseño fue validado visualmente, cumpliendo con los siguientes criterios:
+
+* Presentación clara de los tipos de casos más atendidos.
+
+* Distribución ordenada de gráficas con enfoque en análisis semanal.
+
+* Estilo visual limpio y coherente
