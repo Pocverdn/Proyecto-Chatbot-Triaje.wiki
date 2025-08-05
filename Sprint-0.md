@@ -18,6 +18,15 @@ Día a día, la Escuela de Ciencias Aplicadas e Ingeniería de la Universidad EA
 
 ### 1. 1. 4. Descripción del proceso de interacción
 
+**Eafitense:**
+<img width="274" height="821" alt="image" src="https://github.com/user-attachments/assets/32ee8bbd-9112-4f0d-923c-9df6332183b4" />
+
+**Jefe de pregrado:**
+<img width="301" height="767" alt="image" src="https://github.com/user-attachments/assets/5504cd3f-3aa7-4a15-b29b-c68455826c01" />
+
+**Gestor de solicitudes:**
+<img width="331" height="405" alt="image" src="https://github.com/user-attachments/assets/fdf8db29-08e7-40c0-8ab7-c1518edfdc5d" />
+
 ### 1. 1. 5. Glosario de términos
 
 **Chatbot:** Programa de inteligencia artificial que simula una conversación con el usuario, ofreciendo asistencia automática para resolver dudas frecuentes o guiar en procesos.
