@@ -204,21 +204,21 @@ Rendimiento | 84%   bien, aunque puede fallar en operaciones complejas. | 84%   
 # 2. Diseño de la Arquitectura
 ## 2. 1. Alcance
 Carga regular (plana):
-6 mensajes por semana (promedio)
-24 mensajes al mes
+* 6 mensajes por semana (promedio)
+* 24 mensajes al mes
 
 A lo largo de ~8-10 semanas del semestre.
 #
 Carga pico (inicio y fin de semestre):
-30–50 mensajes por semana
-Por un periodo de 2–3 semanas (al inicio y final de cada semestre)
+* 30–50 mensajes por semana
+* Por un periodo de 2–3 semanas (al inicio y final de cada semestre)
 
 
 
 ## 2. 2. Dimensiones del sistema y Requisitos no funcionales
 
 * La latencia de extremo a extremo para el procesamiento de trabajos debe ser aceptable dentro de una ventana de 1 a 3 minutos bajo carga normal.
-* El sistema debe manejar decenas de solicitudes por semana sin degradación en la capacidad de respuesta.\
+* El sistema debe manejar decenas de solicitudes por semana sin degradación en la capacidad de respuesta.
 * Los costos de computación inactivos deben ser minimizados.
 * Solo los servicios esenciales deben estar siempre en funcionamiento.
 * Los servicios solo para administradores deben estar aislados.
