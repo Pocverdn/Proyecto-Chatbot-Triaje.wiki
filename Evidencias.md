@@ -1,4 +1,4 @@
-# Evidencias del Sprint 1
+# Evidencias del Sprint 0
 
 ### Reunión 1 (31/07/2025)
 
