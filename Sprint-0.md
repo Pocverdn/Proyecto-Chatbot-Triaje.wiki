@@ -247,10 +247,8 @@ Servicio que ejecuta lógica personalizada (como una Azure Function, pero con ma
 Power BI:
 Herramienta de visualización que presenta métricas sobre el uso del sistema, análisis de consultas y rendimiento del chatbot.
 ## 2. 5. Diagrama de componentes del sistema
-# 
-Al principio estábamos pensando en esta arquitectura pero por limites que cambio el cliente entonces nos toco cambiar para la de abajo.
+# Al principio estábamos pensando en esta arquitectura pero por limites que cambio el cliente entonces nos toco cambiar para la de abajo.
 
-# 
 <img width="1721" height="1131" alt="Diagrama_arquitectura drawio" src="https://github.com/user-attachments/assets/5ff3d4fe-188b-48a5-a914-dc714d5c5e9b" />
 
 # Después implementamos la siguiente architectura mientras esperábamos la confirmación de las licencias.
