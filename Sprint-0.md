@@ -249,12 +249,16 @@ Herramienta de visualización que presenta métricas sobre el uso del sistema, a
 ## 2. 5. Diagrama de componentes del sistema
 # 
 Al principio estábamos pensando en esta arquitectura pero por limites que cambio el cliente entonces nos toco cambiar para la de abajo.
+
 # 
 <img width="1721" height="1131" alt="Diagrama_arquitectura drawio" src="https://github.com/user-attachments/assets/5ff3d4fe-188b-48a5-a914-dc714d5c5e9b" />
+
 # Después implementamos la siguiente architectura mientras esperábamos la confirmación de las licencias.
 
 <img width="541" height="491" alt="Untitled Diagram drawio (1)" src="https://github.com/user-attachments/assets/f0d03d44-51e0-497f-ab12-9b06fc6e9c1e" />
+
 # De ultimo, la architectura que nos quedamos con es la siguiente debido a que no sabemos si hay presupuesto y nos confirmaron las licencias.
+
 <img width="541" height="341" alt="Arquitecture3 drawio" src="https://github.com/user-attachments/assets/042de327-3bdf-4c4f-8fb0-4c3f6f024e68" />
 
 
