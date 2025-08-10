@@ -199,6 +199,12 @@ Rendimiento | 84%   bien, aunque puede fallar en operaciones complejas. | 84%   
 
 ### 1. 3. 3. Sprint 1 Planning
 
+**Dar click en cada Historia de usuario del sprint 1 para ver: Tareas, Criterios de aceptación, Estimación (En horas), Responsables**
+
+ejemplo:
+<img width="1568" height="823" alt="image" src="https://github.com/user-attachments/assets/5069c036-0ead-428e-99d0-9f2b32b87404" />
+
+
 ### https://github.com/users/Pocverdn/projects/9/views/1
 
 # 2. Diseño de la Arquitectura
