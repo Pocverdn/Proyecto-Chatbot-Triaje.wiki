@@ -189,7 +189,7 @@ Rendimiento | 84%   bien, aunque puede fallar en operaciones complejas. | 84%   
 ## 1. 3. User Story Mapping y Backlog del Producto
 ### 1. 3. 1. Story Mapping
 
-<img width="1682" height="746" alt="image" src="https://github.com/user-attachments/assets/7e396670-34cc-4e48-8d81-27c18c4efdf8" />
+<img width="1796" height="847" alt="image" src="https://github.com/user-attachments/assets/aa3cdc50-8958-431d-9b39-d0767ea3b360" />
 
 ### https://miro.com/app/board/uXjVJYeyxko=
 
