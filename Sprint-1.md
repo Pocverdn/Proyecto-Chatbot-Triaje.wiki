@@ -4,7 +4,7 @@
 
 ### Descripción del negocio
 
-[Proyecto bot] es una plataforma web desarrollada en Power Apps que facilita el acceso a la información dentro y fuera de academias y universidades. Su objetivo es brindar herramientas que permitan resolver de manera rápida y autónoma las dudas frecuentes de la comunidad, a través de un chatbot y un sistema de triaje, reduciendo la necesidad de contar con atención por parte del personal y asegurando que el usuario pueda obtener respuestas a sus consultas o, si es necesario, facilitándole la comunicación con el personal autorizado. [Proyecto bot] es una herramienta que automatiza procesos de atención al cliente, reduciendo carga de trabajo y satisfaciendo las necesidades de los usuarios.
+UniBot es una plataforma web desarrollada en Power Apps que facilita el acceso a la información dentro y fuera de academias y universidades. Su objetivo es brindar herramientas que permitan resolver de manera rápida y autónoma las dudas frecuentes de la comunidad, a través de un chatbot y un sistema de triaje, reduciendo la necesidad de contar con atención por parte del personal y asegurando que el usuario pueda obtener respuestas a sus consultas o, si es necesario, facilitándole la comunicación con el personal autorizado. UniBot es una herramienta que automatiza procesos de atención al cliente, reduciendo carga de trabajo y satisfaciendo las necesidades de los usuarios.
 
 
 ### Fundadores / Equipo de gestión
