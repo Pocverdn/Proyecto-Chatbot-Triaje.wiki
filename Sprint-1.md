@@ -50,3 +50,21 @@
 * **Largo Plazo (3 años)**: Expandirnos a academias y escuelas tanto del ámbito público como privado
 
 
+## Descripción del Negocio
+
+### Historia y Antecedentes
+
+[Proyecto bot] fue creado con el objetivo de reducir la carga laboral y mejorar la satisfacción de los usuarios de la universidad EAFIT, en específico la escuela de ingeniería donde el personal encargado de brindar atención al cliente estaba teniendo dificultades para atender las consultas de los estudiantes causando retrasos en el servicio. Sin embargo, mediante la plataforma, los usuarios podían resolver por sí mismos las consultas, de esta manera garantizando el acceso a la información y reduciendo carga de trabajo.
+
+### Misión y Visión
+
+* **Misión:** Brindar a las comunidades académicas una plataforma que facilite el acceso a la información, optimice la atención al cliente y reduzca la carga laboral del personal.
+
+* **Visión:** Ser una plataforma líder en transformación digital de la atención al cliente, en cuanto a comunidades académicas del país se refiere.
+
+### Valores
+
+* **Accesibilidad:** Asegurar el acceso a la información de manera que todos los usuarios puedan hacer sus propias consultas.
+* **Fiabilidad:** Actualizar periódicamente los datos para garantizar información de calidad.
+* **Sostenibilidad:** Se pretende brindar una solución la cual cuente con el menor costo de mantenimiento posible.
+* **Orientada al usuario:** La solución fue desarrollada pensando en la experiencia del usuario y sus necesidades.
