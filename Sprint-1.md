@@ -108,3 +108,37 @@ En este sentido, UniBot no solo responde a la necesidad de inmediatez que tienen
 
 La estrategia de desarrollo y crecimiento de UniBot se plantea de forma escalonada. En la etapa de introducción, el objetivo es entregar un MVP que pueda ser probado inicialmente en universidades como EAFIT, con el fin de validar la solución y generar una base de clientes. En la fase de crecimiento, que corresponde a los próximos dos o tres años, se buscará expandir la adopción de la plataforma hacia academias y escuelas, tanto privadas como públicas, incorporando nuevas integraciones y funcionalidades según las necesidades detectadas. Finalmente, en la etapa de madurez, se pretende consolidar a UniBot como una herramienta líder en el ámbito académico nacional, con modelos de suscripción flexibles que permitan a las instituciones acceder a diferentes niveles de servicio.
 El ciclo de vida está acompañado por estrategias de actualización periódica de la base de datos, retroalimentación constante con los usuarios y mejoras técnicas que garanticen la fiabilidad y sostenibilidad del producto en el tiempo.
+
+## 5. Implementación
+
+### 5. 1. Cronograma
+
+Para el desarrollo del proyecto el equipo tuve que estar en constante coordinación sobre horarios para acceder al proyecto. Esto debido principalmente a las limitaciones que existen con respecto a las licencias de microsoft 365, en el cual solo un desarrollador puede aplicar cambios a la vez. Esto lógicamente causo problemas al equipo, el cual tuvo que establecer días y horarios para que cada grupo pudiera desarrollar sus HU asignadas, estos horarios fueron:
+
+* HU1 (Búsquedas de asunto): Sebastián Giraldo y Kenia Margarita -- Miercoles 3 de Julio
+* HU2 (Filtrar asuntos): Maximiliano Sanchez -- Viernes 5 de Julio
+* HU3 (Realizar preguntas guiadas): Maximiliano Sanchez y Santiago Sanchez -- Jueves 4 de Julio tarde
+* HU4 (Ver detalles del asunto): Samuel Velez -- Juevez 4 de Julio mañana
+* HU5 (Guardar Asuntos): Sebastián Giraldo y Santiago Sanchez -- Jueves 4 de Julio noche
+
+El fin de semana fue dedicado a realizar pruebas de usuario y desarrollar contenido Front-end.
+
+### 5. 2. Hitos Clave
+
+Durante la implementación de este sprint 1, podemos identificar 3 hitos, los cuales significaron un antes y un después a la hora de seguir desarrollando código, pues estos hitos nos permitieron entender mejor las herramientas con las cuales estábamos trabajando y de esta manera aumentar la eficiencia de trabajo, los hitos son:
+
+* Creación y configuración de las primeras pantallas de Power apps
+* Conexión con base de datos (Exel)
+* Descubrimiento de los bloques de código en Power Apps
+
+Para el descubrimiento de estos hitos tuvimos que pasar primero por un periodo de estudio, por medio de guías y videos de YouTube, los cuales nos tomaron aproximadamente un promedio de 3 horas de aprendizaje sobre como funciona la plataforma.
+
+### 5. 3. Recursos necesarios
+
+Se han identificado dos recursos principales para el desarrollo de nuestra aplicación, estos son:
+
+* Licencias: El uso de plataformas como Power Apps, Share-points, Equipos de teams, Herramientas de office y automatización. Estas fueron accedidas por medio de licencias las cuales se nos brindar por ser estudiantes de la universidad.
+
+* Recursos humanos: Las habilidades de cada uno de los integrantes del equipo, los cuales se les asignaron tareas segun sus especialidades, de esta forma garantizando la mayor eficiencia posible.
+
+Como punto a resaltar, una de las mayores dificultades con la que contamos en este momento es la falta de conocimiento de como funciona la bases de datos de nuestro cliente. Esto nos ha hecho tener que desarrollar la plataforma sin conocimientos de que datos podemos utilizar para personalizar la aplicación.
