@@ -1,13 +1,13 @@
-# Modelo de negocio
+# Plan de Negocio
 
-## Resumen Ejecutivo
+## 1. Resumen Ejecutivo
 
-### Descripción del negocio
+### 1. 1. Descripción del negocio
 
 UniBot es una plataforma web desarrollada en Power Apps que facilita el acceso a la información dentro y fuera de academias y universidades. Su objetivo es brindar herramientas que permitan resolver de manera rápida y autónoma las dudas frecuentes de la comunidad, a través de un chatbot y un sistema de triaje, reduciendo la necesidad de contar con atención por parte del personal y asegurando que el usuario pueda obtener respuestas a sus consultas o, si es necesario, facilitándole la comunicación con el personal autorizado. UniBot es una herramienta que automatiza procesos de atención al cliente, reduciendo carga de trabajo y satisfaciendo las necesidades de los usuarios.
 
 
-### Fundadores / Equipo de gestión
+### 1. 2. Fundadores / Equipo de gestión
 
 * **Santiago Sánchez** (Product Owner - Programador) - Cuanta con experiencia en liderazgo de equipos y manejos de proyectos
 * **Kenia Toscano** (Diseñadora UX-UI -- Vendedora de software) - Cuanta con experiencia en el desarrollo de front-end y habilidades de comunicación con clientes
@@ -16,22 +16,22 @@ UniBot es una plataforma web desarrollada en Power Apps que facilita el acceso a
 * **Samuel Vélez** (Programador) - Cuenta con experiencia en desarrollo back-end
 
 
-### Productos / Servicios
+### 1. 3. Productos / Servicios
 
 * **Conexión con el Workspace:** Nuestra aplicación puede ser integrada fácilmente dentro de plataformas de trabajo como Teams, Zoom Workspace o Slack.
 * **Conexión con los sistemas:** La aplicación puede ser adaptada fácilmente a las diferentes necesidades que tiene cada una de las academias, facilitando el acceso a la información más especifica.
 * **Sistema de tickets:** La plataforma incorpora un sistema de tickets que permite organizar y priorizar la atención a los usuarios, garantizando un servicio más ordenado y eficiente.
 
 
-### Mercado Objetivo
+### 1. 4. Mercado Objetivo
 
 * Academias
 * Universidades
 * Escuelas
 
-### Competencia
+### 1. 5. Competencia
 
-[Proyecto bot] compite en un área donde predomina los programas de terceros que se puede integrar fácilmente a sistemas ya existentes, algunos de estos ya vienen con un sistema de triaje integrado, y otros se pueden integrar a triajes existentes, programas como:
+Unibot compite en un área donde predomina los programas de terceros que se puede integrar fácilmente a sistemas ya existentes, algunos de estos ya vienen con un sistema de triaje integrado, y otros se pueden integrar a triajes existentes, programas como:
 
 | **Criterios**       | **Ada**                                                                 | **SnapEngage**                                         | **Zendesk**                                                       | **OpenAI**                                                 | **HubSpot**                                               |
 |----------------------|-------------------------------------------------------------------------|-------------------------------------------------------|--------------------------------------------------------------------|------------------------------------------------------------|------------------------------------------------------------|
@@ -43,26 +43,26 @@ UniBot es una plataforma web desarrollada en Power Apps que facilita el acceso a
 | **Rendimiento**     | 84% bien, aunque puede fallar en operaciones complejas.                 | 84% bien, aunque puede fallar en operaciones complejas | Atiende a 200 mil clientes en total y 500 mil simultáneos          | Rápido, eficiente pero alto costo                          | Carga rápida y alta disponibilidad                        |
 
 
-### Objetivos a Corto y Largo Plazo
+### 1. 6. Objetivos a Corto y Largo Plazo
 
 * **Corto Plazo (1 año)**: Entregar un MVP, hace integración con universidades, crear una base de clientes.
 
 * **Largo Plazo (3 años)**: Expandirnos a academias y escuelas tanto del ámbito público como privado
 
 
-## Descripción del Negocio
+## 2. Descripción del Negocio
 
-### Historia y Antecedentes
+### 2. 1. Historia y Antecedentes
 
-[Proyecto bot] fue creado con el objetivo de reducir la carga laboral y mejorar la satisfacción de los usuarios de la universidad EAFIT, en específico la escuela de ingeniería donde el personal encargado de brindar atención al cliente estaba teniendo dificultades para atender las consultas de los estudiantes causando retrasos en el servicio. Sin embargo, mediante la plataforma, los usuarios podían resolver por sí mismos las consultas, de esta manera garantizando el acceso a la información y reduciendo carga de trabajo.
+Unibot fue creado con el objetivo de reducir la carga laboral y mejorar la satisfacción de los usuarios de la universidad EAFIT, en específico la escuela de ingeniería donde el personal encargado de brindar atención al cliente estaba teniendo dificultades para atender las consultas de los estudiantes causando retrasos en el servicio. Sin embargo, mediante la plataforma, los usuarios podían resolver por sí mismos las consultas, de esta manera garantizando el acceso a la información y reduciendo carga de trabajo.
 
-### Misión y Visión
+### 2. 2. Misión y Visión
 
 * **Misión:** Brindar a las comunidades académicas una plataforma que facilite el acceso a la información, optimice la atención al cliente y reduzca la carga laboral del personal.
 
 * **Visión:** Ser una plataforma líder en transformación digital de la atención al cliente, en cuanto a comunidades académicas del país se refiere.
 
-### Valores
+### 2. 3. Valores
 
 * **Accesibilidad:** Asegurar el acceso a la información de manera que todos los usuarios puedan hacer sus propias consultas.
 * **Fiabilidad:** Actualizar periódicamente los datos para garantizar información de calidad.
