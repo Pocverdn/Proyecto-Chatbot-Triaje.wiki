@@ -68,3 +68,43 @@ Unibot fue creado con el objetivo de reducir la carga laboral y mejorar la satis
 * **Fiabilidad:** Actualizar periódicamente los datos para garantizar información de calidad.
 * **Sostenibilidad:** Se pretende brindar una solución la cual cuente con el menor costo de mantenimiento posible.
 * **Orientada al usuario:** La solución fue desarrollada pensando en la experiencia del usuario y sus necesidades.
+
+## 3. Análisis del Mercado.
+
+### 3. 1. Investigación de mercado.
+
+El análisis del entorno demuestra que en las instituciones educativas existe una necesidad clara de digitalizar y automatizar los procesos de atención al usuario. Casos como el de la Universidad EAFIT, donde la gestión de solicitudes se ha visto saturada, ponen en evidencia la urgencia de contar con soluciones que optimicen estos procesos. Aunque el mercado ofrece plataformas como Zendesk, HubSpot u OpenAI, la mayoría están orientadas a sectores comerciales o empresariales y no responden directamente a las dinámicas propias de las universidades y academias. Esto representa una oportunidad para UniBot, ya que su propuesta se fundamenta en atender un nicho específico con una herramienta desarrollada para resolver problemáticas reales del ámbito académico.
+
+### 3. 2. Segmentación del mercado.
+
+El mercado objetivo de UniBot se encuentra compuesto principalmente por universidades privadas, que suelen ser pioneras en la adopción de nuevas tecnologías. Posteriormente, se busca expandir la solución hacia instituciones públicas, academias técnicas y, en el largo plazo, escuelas. En todos estos segmentos se identifican necesidades comunes como la reducción de la carga de trabajo del personal administrativo, la optimización en los tiempos de respuesta y la posibilidad de garantizar un acceso más rápido a la información. A diferencia de soluciones generalistas, UniBot concentra sus esfuerzos en responder a estas necesidades específicas del entorno académico.
+
+### 3. 3. Clientes objetivo.
+
+Los principales usuarios de UniBot son los estudiantes, quienes requieren respuestas inmediatas y confiables a sus dudas frecuentes, además de un sistema de seguimiento automatizado que les brinde mayor seguridad en la gestión de sus solicitudes. De manera secundaria, también se incluyen los administrativos y docentes, que actualmente enfrentan una sobrecarga de tareas y encontrarán en la herramienta un apoyo para ordenar y agilizar su trabajo. Finalmente, las áreas de TI también forman parte del público objetivo, dado que serán responsables de implementar y mantener la solución dentro de la infraestructura tecnológica de la institución. En conjunto, cada cliente objetivo representa un rol clave que refuerza la pertinencia de UniBot en el ecosistema académico.
+
+### 3. 4. Análisis de competencia.
+
+Dentro del mercado existen actores como Ada, SnapEngage, Zendesk, OpenAI y HubSpot, que ofrecen chatbots o sistemas de gestión de tickets. Sin embargo, aunque son herramientas funcionales y robustas, no han sido diseñadas específicamente para las necesidades del sector educativo. Por ejemplo, OpenAI es capaz de resolver dudas generales pero no puede integrarse de manera nativa con los sistemas internos de una universidad; mientras que HubSpot ofrece soluciones muy completas, aunque están orientadas principalmente a ventas y marketing. Frente a esto, UniBot presenta una ventaja competitiva al ser una plataforma creada exclusivamente para instituciones educativas, capaz de integrar triaje automatizado y chatbot en una sola solución que atiende tanto a estudiantes como a personal administrativo.
+
+## 4. Producto o Servicio.
+
+### 4. 1. Descripción del Producto / Servicio.
+
+UniBot es una plataforma web desarrollada en Power Apps que combina un chatbot con un sistema de triaje para optimizar la atención dentro de universidades, academias y escuelas. Su diseño permite integrarse con herramientas de trabajo colaborativo como Microsoft Teams, Zoom Workspace o Slack, lo que facilita su adopción en entornos ya utilizados por las instituciones. Además, el sistema se adapta a las necesidades de cada entidad educativa mediante la conexión con sus propios sistemas internos, garantizando un acceso ágil a la información más relevante para los usuarios.
+Entre sus funcionalidades principales se encuentran:
+
+* Integración con plataformas de comunicación y trabajo colaborativo.
+* Adaptación a los sistemas internos de cada institución.
+* Implementación de un sistema de tickets que organiza, prioriza y da seguimiento a las solicitudes.
+* Gracias a estas características, UniBot se convierte en una herramienta práctica que no solo responde dudas frecuentes, sino que también organiza el flujo de solicitudes de manera más eficiente.
+
+### 4. 2. Propuesta de Valor.
+
+El valor diferencial de UniBot radica en su especialización. Mientras que otras plataformas como Zendesk o HubSpot se enfocan en sectores corporativos o comerciales, UniBot fue creado para resolver los problemas específicos del ámbito académico. Su propuesta de valor se centra en reducir la carga laboral del personal administrativo, mejorar la experiencia de los estudiantes y garantizar que cada consulta reciba atención adecuada, ya sea de forma automática o con la intervención del personal autorizado.
+En este sentido, UniBot no solo responde a la necesidad de inmediatez que tienen los estudiantes, sino que también aporta sostenibilidad y eficiencia a las instituciones, al ser una solución de bajo costo de mantenimiento y adaptable a diferentes contextos educativos.
+
+### 4. 3. Ciclo de Vida del Producto.
+
+La estrategia de desarrollo y crecimiento de UniBot se plantea de forma escalonada. En la etapa de introducción, el objetivo es entregar un MVP que pueda ser probado inicialmente en universidades como EAFIT, con el fin de validar la solución y generar una base de clientes. En la fase de crecimiento, que corresponde a los próximos dos o tres años, se buscará expandir la adopción de la plataforma hacia academias y escuelas, tanto privadas como públicas, incorporando nuevas integraciones y funcionalidades según las necesidades detectadas. Finalmente, en la etapa de madurez, se pretende consolidar a UniBot como una herramienta líder en el ámbito académico nacional, con modelos de suscripción flexibles que permitan a las instituciones acceder a diferentes niveles de servicio.
+El ciclo de vida está acompañado por estrategias de actualización periódica de la base de datos, retroalimentación constante con los usuarios y mejoras técnicas que garanticen la fiabilidad y sostenibilidad del producto en el tiempo.
