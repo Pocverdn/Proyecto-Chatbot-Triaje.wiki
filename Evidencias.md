@@ -40,7 +40,7 @@ Adicionalmente, tuvimos una discusión sobre el futuro de la plataforma y a qui�
 
 Link: https://eafit-my.sharepoint.com/personal/svelezg8_eafit_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fsvelezg8%5Feafit%5Fedu%5Fco%2FDocuments%2FGrabaciones%2FReunion%20Proyecto2%20Grupo%208%2E%2D20250904%5F140344%2DGrabaci%C3%B3n%20de%20la%20reuni%C3%B3n%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E3569a192%2Dc934%2D403e%2Da52d%2D2eed19e0c870&isDarkMode=true
 
-Reunión 2 (26/08/2005)
+## Reunión 2 (26/08/2005)
 
 Reunión en la que realizamos la coordinación de los equipos para cada HU, repartimos fechas, casos de pruebas y tareas necesarias para llevar a cabo el sprint 1. Esta reunión fue muy importante dado a las limitaciones de la plataforma, donde únicamente un usuario a la vez puede modificar el proyecto
 
