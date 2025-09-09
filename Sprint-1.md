@@ -115,11 +115,11 @@ El ciclo de vida está acompañado por estrategias de actualización periódica 
 
 Para el desarrollo del proyecto el equipo tuve que estar en constante coordinación sobre horarios para acceder al proyecto. Esto debido principalmente a las limitaciones que existen con respecto a las licencias de microsoft 365, en el cual solo un desarrollador puede aplicar cambios a la vez. Esto lógicamente causo problemas al equipo, el cual tuvo que establecer días y horarios para que cada grupo pudiera desarrollar sus HU asignadas, estos horarios fueron:
 
-* HU1 (Búsquedas de asunto): Sebastián Giraldo y Kenia Margarita -- Miercoles 3 de Julio
-* HU2 (Filtrar asuntos): Maximiliano Sanchez -- Viernes 5 de Julio
-* HU3 (Realizar preguntas guiadas): Maximiliano Sanchez y Santiago Sanchez -- Jueves 4 de Julio tarde
-* HU4 (Ver detalles del asunto): Samuel Velez -- Juevez 4 de Julio mañana
-* HU5 (Guardar Asuntos): Sebastián Giraldo y Santiago Sanchez -- Jueves 4 de Julio noche
+* HU1 (Búsquedas de asunto): Sebastián Giraldo y Kenia Margarita -- miércoles 3 de septiembre
+* HU2 (Filtrar asuntos): Maximiliano Sánchez -- viernes 5 de septiembre
+* HU3 (Realizar preguntas guiadas): Maximiliano Sánchez y Santiago Sánchez -- jueves 4 de septiembre tarde
+* HU4 (Ver detalles del asunto): Samuel Vélez -- jueves 4 de septiembre mañana
+* HU5 (Guardar Asuntos): Sebastián Giraldo y Santiago Sanchez -- Jueves 4 de Septiembre noche
 
 El fin de semana fue dedicado a realizar pruebas de usuario y desarrollar contenido Front-end.
 
