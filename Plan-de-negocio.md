@@ -166,7 +166,7 @@ Para llevar a cabo el proyecto de UniBot hemos creado una tabla que lleva el reg
 
 | RUBROS                                     |      Propio (equipo emprendedor)      |   TOTAL   |
 |--------------------------------------------|:-------------------------------------:|-----------|
-| PERSONAL                                   |               COP 20M                 | COP 20M   |
+| PERSONAL                                   |               COP 15M                 | COP 15M   |
 | EQUIPOS                                    |               COP 8M                  | COP 8M    |
 | SOFTWARE                                   |               COP 3M                  | COP 3M    |
 | MATERIALES                                 |               COP 2M                  | COP 2M    |
@@ -175,7 +175,32 @@ Para llevar a cabo el proyecto de UniBot hemos creado una tabla que lleva el reg
 | PUBLICACIONES, PATENTES O REGISTRO SOFTWARE |              COP 10M                  | COP 10M   |
 | SERVICIOS TÉCNICOS                         |               COP 2M                  | COP 2M    |
 | VIAJES                                     |               COP 0                   | COP 0     |
-| **TOTAL**                                  |                                       | **COP 46M** |
+| **TOTAL**                                  |                                       | **COP 41M** |
 
+El coste total resulta ser 41.000.000 COP, gran parte de este presupuesto va tanto a la licenciamiento del software como al pago del persona desarrollador. Adicionalmente hay pagos por licencias en las herramientas utilizadas como pueden ser la suit de microsoft para el desarrollo de aplicaciones (Power apps, Power Automate, Power BI) y el coste de equipos de almacenamiento de datos.
 
 ### Presupuesto de la operación
+
+En el presupuesto de operación hemos identificados costos fijos necesarios para mantener la plataforma como costos variables los cuales están asociados al crecimiento de usuarios y lo que implica en términos de escalabilidad, a continuación mostraremos dichos costos.
+
+**Costos fijos**
+Los costos fijos incluyen los gastos que las instituciones deben asumir cada mes para mantener la aplicación, abarca tanto costo de personal como costos de licencia e internet.
+
+| Rubro                    | Valor mensual                       |
+|---------------------------|:-----------------------------------:|
+| Personal                  | COP 5M                              |
+| Licencias de software     | COP 1.5M                            |
+| Servicios en la nube      | COP 1M                              |
+| Internet y comunicaciones | A disposición del proveedor         |
+| Otros gastos operativos   | COP 1M                              |
+| **Total**                 | **COP 8.5M**                        |
+
+**Costos variables**
+Los costos variables están asociados a la cantidad de usuarios que utilizan la aplicación, entre mas usuarios usen la app de manera simultanea mayor será  el costo variable
+
+| Rubro                         | Valor por unidad o cliente       |
+|-------------------------------|:--------------------------------:|
+| Costo adicional de soporte    | COP 5.000                        |
+| Mantenimiento técnico puntual | COP 3.000                        |
+| Costo de infraestructura      | COP 10.000                       |
+| **Total aproximado**          | **COP 18.000**                    |
