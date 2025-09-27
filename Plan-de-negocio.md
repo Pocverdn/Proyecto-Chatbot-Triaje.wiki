@@ -156,5 +156,26 @@ El principal publico de UniBot son las instituciones académicas como universida
 * Marketing digital por medio de plataformas como LinkedIn y Google ads los cuales van dirigidos a directivos de las institucione
 * Testimonios y casos de uso de instituciones.
 
+### Estrategias de ventas
+* Modelo de suscripción SaaS, pago mensual o anual por institución
+
+## Finanzas
+
+### Presupuesto pre-operación
+Para llevar a cabo el proyecto de UniBot hemos creado una tabla que lleva el registro del presupuesto necesario, a continuación se presenta:
+
+| RUBROS                                     |      Propio (equipo emprendedor)      |   TOTAL   |
+|--------------------------------------------|:-------------------------------------:|-----------|
+| PERSONAL                                   |               COP 20M                 | COP 20M   |
+| EQUIPOS                                    |               COP 8M                  | COP 8M    |
+| SOFTWARE                                   |               COP 3M                  | COP 3M    |
+| MATERIALES                                 |               COP 2M                  | COP 2M    |
+| SALIDAS DE CAMPO                           |               COP 1M                  | COP 1M    |
+| MATERIAL BIBLIOGRÁFICO                     |               COP 0                   | COP 0     |
+| PUBLICACIONES, PATENTES O REGISTRO SOFTWARE |              COP 10M                  | COP 10M   |
+| SERVICIOS TÉCNICOS                         |               COP 2M                  | COP 2M    |
+| VIAJES                                     |               COP 0                   | COP 0     |
+| **TOTAL**                                  |                                       | **COP 46M** |
 
 
+### Presupuesto de la operación
