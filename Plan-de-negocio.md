@@ -139,6 +139,22 @@ Se han identificado dos recursos principales para el desarrollo de nuestra aplic
 
 * Licencias: El uso de plataformas como Power Apps, Share-points, Equipos de teams, Herramientas de office y automatización. Estas fueron accedidas por medio de licencias las cuales se nos brindar por ser estudiantes de la universidad.
 
-* Recursos humanos: Las habilidades de cada uno de los integrantes del equipo, los cuales se les asignaron tareas segun sus especialidades, de esta forma garantizando la mayor eficiencia posible.
+* Recursos humanos: Las habilidades de cada uno de los integrantes del equipo, los cuales se les asignaron tareas según sus especialidades, de esta forma garantizando la mayor eficiencia posible.
 
 Como punto a resaltar, una de las mayores dificultades con la que contamos en este momento es la falta de conocimiento de como funciona la bases de datos de nuestro cliente. Esto nos ha hecho tener que desarrollar la plataforma sin conocimientos de que datos podemos utilizar para personalizar la aplicación.
+
+## 6. Estrategia de Marketing y Ventas
+
+### Publico objetivo:
+
+El principal publico de UniBot son las instituciones académicas como universidades, academias técnicas y escuelas, específicamente nos centramos en el área de atención al estudiante y gestión administrativa. Buscamos mejorar la eficiencia en los servicios al usuario y reducir costes de operación que implican estas áreas, de igual manera, los estudiantes y docentes se ven beneficiados de manera indirecta al contar con atención mas rápida y accesible.
+
+### Estrategias de promoción:
+* Marketing institucional por medio de Ferias y eventos académicos
+* Alianzas estratégicas con universidades y entidades
+* Demos limitadas
+* Marketing digital por medio de plataformas como LinkedIn y Google ads los cuales van dirigidos a directivos de las institucione
+* Testimonios y casos de uso de instituciones.
+
+
+
