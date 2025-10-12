@@ -238,3 +238,15 @@ Durante el primer año de operación se proyecta un crecimiento progresivo, alca
 | **Total promedio por cliente**                            | **COP 10.000.000**         |
 
 La tabla presentada muestra la estructura de precios de los principales productos y servicios ofrecidos, destacando una estrategia diversificada que combina ingresos recurrentes y únicos. La suscripción básica y la suscripción premium representan las fuentes principales de ingreso mensual, mientras que los servicios de personalización e integración con sistemas académicos aportan valor agregado mediante pagos únicos de mayor monto. Además, la capacitación al personal administrativo y el soporte técnico adicional complementan la oferta, fortaleciendo la relación con los clientes y garantizando continuidad operativa. En conjunto, el valor promedio por cliente se estima en COP 10.000.000, lo que evidencia un modelo sostenible que equilibra rentabilidad y flexibilidad según las necesidades de cada institución.
+
+### Proyección en el primer año de operación.
+
+| Concepto / Mes                | 1       | 2       | 3       | 4       | 5       | 6       | 7       | 8       | 9       | 10      | 11      | 12      |
+|--------------------------------|:-------:|:-------:|:-------:|:-------:|:-------:|:-------:|:-------:|:-------:|:-------:|:-------:|:-------:|:-------:|
+| **Clientes o ventas estimados**| 1       | 2       | 3       | 4       | 5       | 6       | 6       | 7       | 8       | 9       | 9       | 10      |
+| **Ingresos (COP)**             | 1.500.000 | 3.000.000 | 4.500.000 | 6.000.000 | 7.500.000 | 9.000.000 | 9.000.000 | 10.500.000 | 12.000.000 | 13.500.000 | 13.500.000 | 15.000.000 |
+| **Egresos (COP)**              | 500.000 | 700.000 | 900.000 | 1.100.000 | 1.300.000 | 1.500.000 | 1.500.000 | 1.700.000 | 1.900.000 | 2.100.000 | 2.100.000 | 2.300.000 |
+| **Ganancia neta (COP)**        | 1.000.000 | 2.300.000 | 3.600.000 | 4.900.000 | 6.200.000 | 7.500.000 | 7.500.000 | 8.800.000 | 10.100.000 | 11.400.000 | 11.400.000 | 12.700.000 |
+| **Total anual (COP)**          | **—**   | **—**   | **—**   | **—**   | **—**   | **—**   | **—**   | **—**   | **—**   | **—**   | **—**   | **105.000.000 (ingresos)** |
+
+La proyección del primer año de operación muestra un crecimiento sostenido tanto en el número de clientes como en los ingresos mensuales, alcanzando un total de diez clientes activos y COP 105.000.000 en ingresos al cierre del año. Los egresos aumentan de forma proporcional al crecimiento del negocio, reflejando los costos asociados a soporte, mantenimiento e infraestructura necesarios para garantizar la calidad del servicio. A pesar de este incremento en los gastos, la ganancia neta mantiene una tendencia positiva, lo que evidencia la viabilidad y rentabilidad del modelo. En general, las cifras proyectadas indican un desempeño financiero saludable, con potencial de expansión en los siguientes años si se mantiene una gestión eficiente de recursos y estrategias efectivas de retención y adquisición de clientes.
