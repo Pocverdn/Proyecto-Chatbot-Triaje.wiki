@@ -223,3 +223,18 @@ Los costos variables están asociados a la cantidad de usuarios que utilizan la 
 | Diciembre    | 1               | 10               | 15.000.000               |
 | **Total estimado del primer año** |                 |                          | **105.000.000**          |
 
+Durante el primer año de operación se proyecta un crecimiento progresivo, alcanzando seis clientes activos a mitad de año y cerrando con diez en diciembre, lo que refleja una buena aceptación del servicio y una tendencia positiva hacia el cierre del periodo. Los meses de julio y noviembre presentan una estabilización sin nuevos clientes, lo que puede interpretarse como una pausa natural del mercado y una oportunidad para fortalecer la retención y el soporte. Con un ingreso total estimado de COP 105.000.000, el modelo demuestra solidez y potencial de expansión gracias a su esquema basado en suscripciones y servicios complementarios. Se recomienda analizar los meses con crecimiento nulo para identificar causas y aplicar estrategias comerciales o promocionales que mantengan un ritmo sostenido de captación, asegurando así la escalabilidad y estabilidad financiera en los años siguientes.
+
+### Tipo de producto o servicio a ofrecer y valor de venta por unidad o cliente.
+
+| Producto o Servicio                                      | Valor por Unidad o Cliente |
+|-----------------------------------------------------------|:--------------------------:|
+| Suscripción básica (licencia institucional mensual)       | COP 1.500.000              |
+| Suscripción premium (con soporte prioritario)             | COP 2.500.000              |
+| Personalización de la plataforma (pago único)             | COP 3.000.000              |
+| Integración con sistemas académicos (por módulo)          | COP 2.000.000              |
+| Capacitación al personal administrativo (por grupo)       | COP 800.000                |
+| Soporte técnico adicional (por solicitud)                 | COP 200.000                |
+| **Total promedio por cliente**                            | **COP 10.000.000**         |
+
+
