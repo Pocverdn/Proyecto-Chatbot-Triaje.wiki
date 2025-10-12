@@ -207,25 +207,19 @@ Los costos variables están asociados a la cantidad de usuarios que utilizan la 
 
 ### Primer año de operación.
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-Mes | Clientes Nuevos | Clientes Totales | Ingresos Mensuales (COP)
--- | -- | -- | --
-Enero | 1 | 1 | 1.500.000
-Febrero | 1 | 2 | 3.000.000
-Marzo | 1 | 3 | 4.500.000
-Abril | 1 | 4 | 6.000.000
-Mayo | 1 | 5 | 7.500.000
-Junio | 1 | 6 | 9.000.000
-Julio | 0 | 6 | 9.000.000
-Agosto | 1 | 7 | 10.500.000
-Septiembre | 1 | 8 | 12.000.000
-Octubre | 1 | 9 | 13.500.000
-Noviembre | 0 | 9 | 13.500.000
-Diciembre | 1 | 10 | 15.000.000
-Total estimado del primer año |   |   | 105.000.000
+| Mes         | Clientes Nuevos | Clientes Totales | Ingresos Mensuales (COP) |
+|--------------|:---------------:|:----------------:|:------------------------:|
+| Enero        | 1               | 1                | 1.500.000                |
+| Febrero      | 1               | 2                | 3.000.000                |
+| Marzo        | 1               | 3                | 4.500.000                |
+| Abril        | 1               | 4                | 6.000.000                |
+| Mayo         | 1               | 5                | 7.500.000                |
+| Junio        | 1               | 6                | 9.000.000                |
+| Julio        | 0               | 6                | 9.000.000                |
+| Agosto       | 1               | 7                | 10.500.000               |
+| Septiembre   | 1               | 8                | 12.000.000               |
+| Octubre      | 1               | 9                | 13.500.000               |
+| Noviembre    | 0               | 9                | 13.500.000               |
+| Diciembre    | 1               | 10               | 15.000.000               |
+| **Total estimado del primer año** |                 |                          | **105.000.000**          |
 
-</body></html><!--EndFragment-->
-</body>
-</html>
