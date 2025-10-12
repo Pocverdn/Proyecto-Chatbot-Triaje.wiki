@@ -237,4 +237,4 @@ Durante el primer año de operación se proyecta un crecimiento progresivo, alca
 | Soporte técnico adicional (por solicitud)                 | COP 200.000                |
 | **Total promedio por cliente**                            | **COP 10.000.000**         |
 
-
+La tabla presentada muestra la estructura de precios de los principales productos y servicios ofrecidos, destacando una estrategia diversificada que combina ingresos recurrentes y únicos. La suscripción básica y la suscripción premium representan las fuentes principales de ingreso mensual, mientras que los servicios de personalización e integración con sistemas académicos aportan valor agregado mediante pagos únicos de mayor monto. Además, la capacitación al personal administrativo y el soporte técnico adicional complementan la oferta, fortaleciendo la relación con los clientes y garantizando continuidad operativa. En conjunto, el valor promedio por cliente se estima en COP 10.000.000, lo que evidencia un modelo sostenible que equilibra rentabilidad y flexibilidad según las necesidades de cada institución.
