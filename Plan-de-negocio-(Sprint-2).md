@@ -285,3 +285,34 @@ E2E (End-to-End) – valida todo el flujo desde la creación del usuario hasta l
 
 ## Justificación:
 Esta prueba permite comprobar que la autenticación, el acceso a datos y la interacción con los asuntos funcionan correctamente en conjunto.
+
+
+
+# Pruebas de Usabilidad
+## Objetivo
+Establecer una seria de pruebas para optimisar y medir la experiencia de usuario. Esto se hace con el objetivo de crear la mejor experiencia de usuario posible, y esta basada en estandares de la industria. Estas pruebas se centran en analisar una tarea que realizara el usuario, y establece una serie de paramatros que se tienen que cumplir para poder consider esa tarea espesifica como optima para el usuario.
+Estas se dividen en: nombre de la tarea; hipotesis, que cre; preguntas de investigación que se le haran a usuarios de prueba y más importantes criterios de evuluación o parametros
+
+# Prueba 1, responsibidad del chatbot.
+tarea del usuario: hablar con el chat bot.
+Hipotesis: El usurio va querer que el chat bot no se demore mucho para responder sus mensajes.
+Pregunta de investigación: "Crees que el chatbot se demora mucho para mandar un mensaje de respuesta?"
+Criterio: Demora promedio en milisegundos para respuesta de mensajes por parte del chatbot. Por lo visto en otras aplicaciones el promedio tiende a ser de 3 a 5 segundos (3000 a 5000 milisegundos). 
+
+# Prueba 2, Trabersabilidad de menus.
+Tarea: Entrar y salir de menus deseados.
+Hipoteis: Si algun usurio usa nuestro sistema frequentemente una interfaz de usuario que se demore al llegar a un menu o pagina deseada se puede convertir en una experiencia molesta.
+Preguntas de investigación: "Cuanto te demoraste en llegar al la parte de la pagina a la que deseabas ir" y "Cuantos clicks hiciste pare llegar hay?"
+Parametros: clicks requiridos para llegar a cada menu o sub pagina. Tiempo de dmeora promedio de los usuario para llegar a una pagina espesifica.
+
+# prueba 3, claridad de menus.
+Tarea: Saber llegar a un lugar espesifico.
+Hipotesis: Si la pagina no es clara sobre que botton lleva a cual lugar de la pagina, un usuario nuevo puede confundirse, gastar tiempo e incluso poodria no usar el servicio debido a un pobre diseño de interface.
+pregunta: "Cuantos intentos te tomo llegar al lugar al que viniste a la pagina?"
+Parametro: Intentos fallidos de los usuarios.
+
+# prueba 4, llegada de notificaciones del triaje.
+Tarea: Las notificaciones de los eventos de triaje tienen que notificar a los usuarios sobre los eventos de una forma clara, pero poco intrusiva.
+Hipotesis: Los usuarios del triaje no van a quere estar pendientes de este todo el tiempo, pero tampoco les va a gustar que las notificaciones sean intrusivas y no los permitan trabajar.
+Preguntas de investigación: "Cuantas notifcaciones perdidas/no vistas as tenido?" y "Cuantas veces las notificaciones no te an forzado a parar lo que estas haciendo?"
+Parametros: Notificaciones perdidas de los usarios y numero de casos de notificaciones intrusivas. 
