@@ -1,19 +1,22 @@
 # Plan de Negocio
-
 ## 1. Resumen Ejecutivo
+## 1.1. Descripción del negocio
 
-### 1. 1. Descripción del negocio
+UniBot es una plataforma web desarrollada en Power Apps que facilita el acceso a la información dentro y fuera de academias y universidades. Su objetivo es brindar herramientas que permitan resolver, de manera rápida y autónoma, las dudas frecuentes de la comunidad a través de un chatbot y un sistema de triaje.
+De esta forma, se reduce la necesidad de atención por parte del personal y se garantiza que el usuario pueda obtener respuestas a sus consultas o, si es necesario, comunicarse con el personal autorizado.
+UniBot automatiza procesos de atención al cliente, disminuyendo la carga de trabajo y satisfaciendo las necesidades de los usuarios.
 
-UniBot es una plataforma web desarrollada en Power Apps que facilita el acceso a la información dentro y fuera de academias y universidades. Su objetivo es brindar herramientas que permitan resolver de manera rápida y autónoma las dudas frecuentes de la comunidad, a través de un chatbot y un sistema de triaje, reduciendo la necesidad de contar con atención por parte del personal y asegurando que el usuario pueda obtener respuestas a sus consultas o, si es necesario, facilitándole la comunicación con el personal autorizado. UniBot es una herramienta que automatiza procesos de atención al cliente, reduciendo carga de trabajo y satisfaciendo las necesidades de los usuarios.
+## 1.2. Fundadores / Equipo de gestión
 
+- Santiago Sánchez (Product Owner – Programador): Cuenta con experiencia en liderazgo de equipos y gestión de proyectos.
 
-### 1. 2. Fundadores / Equipo de gestión
+- Kenia Toscano (Diseñadora UX/UI – Vendedora de software): Cuenta con experiencia en desarrollo front-end y habilidades de comunicación con clientes.
 
-* **Santiago Sánchez** (Product Owner - Programador) - Cuanta con experiencia en liderazgo de equipos y manejos de proyectos
-* **Kenia Toscano** (Diseñadora UX-UI -- Vendedora de software) - Cuanta con experiencia en el desarrollo de front-end y habilidades de comunicación con clientes
-* **Maximiliano Sánchez** (Arquitecto -- Programador) - Cuenta con experiencia en el desarrollo de arquitecturas de software y desarrollo back-end
-* **Sebastián Giraldo** (Programador -- Tester) - Cuenta con experiencia en desarrollo back-end y front-end
-* **Samuel Vélez** (Programador) - Cuenta con experiencia en desarrollo back-end
+- Maximiliano Sánchez (Arquitecto – Programador): Cuenta con experiencia en el diseño de arquitecturas de software y desarrollo back-end.
+
+- Sebastián Giraldo (Programador – Tester): Cuenta con experiencia en desarrollo back-end y front-end.
+
+- Samuel Vélez (Programador): Cuenta con experiencia en desarrollo back-end.
 
 
 ### 1. 3. Productos / Servicios
@@ -290,29 +293,45 @@ Esta prueba permite comprobar que la autenticación, el acceso a datos y la inte
 
 # Pruebas de Usabilidad
 ## Objetivo
-Establecer una seria de pruebas para optimisar y medir la experiencia de usuario. Esto se hace con el objetivo de crear la mejor experiencia de usuario posible, y esta basada en estandares de la industria. Estas pruebas se centran en analisar una tarea que realizara el usuario, y establece una serie de paramatros que se tienen que cumplir para poder consider esa tarea espesifica como optima para el usuario.
-Estas se dividen en: nombre de la tarea; hipotesis, que cre; preguntas de investigación que se le haran a usuarios de prueba y más importantes criterios de evuluación o parametros
 
-### Prueba 1, responsibidad del chatbot.
-tarea del usuario: hablar con el chat bot.
-Hipotesis: El usurio va querer que el chat bot no se demore mucho para responder sus mensajes.
-Pregunta de investigación: "Crees que el chatbot se demora mucho para mandar un mensaje de respuesta?"
-Criterio: Demora promedio en milisegundos para respuesta de mensajes por parte del chatbot. Por lo visto en otras aplicaciones el promedio tiende a ser de 3 a 5 segundos (3000 a 5000 milisegundos). 
+Establecer una serie de pruebas para optimizar y medir la experiencia de usuario.
+Esto se hace con el objetivo de crear la mejor experiencia posible, basada en los estándares de la industria.
+Estas pruebas se centran en analizar una tarea que realizará el usuario y establecen una serie de parámetros que deben cumplirse para considerar dicha tarea específica como óptima para el usuario.
 
-### Prueba 2, Trabersabilidad de menus.
-Tarea: Entrar y salir de menus deseados.
-Hipoteis: Si algun usurio usa nuestro sistema frequentemente una interfaz de usuario que se demore al llegar a un menu o pagina deseada se puede convertir en una experiencia molesta.
-Preguntas de investigación: "Cuanto te demoraste en llegar al la parte de la pagina a la que deseabas ir" y "Cuantos clicks hiciste pare llegar hay?"
-Parametros: clicks requiridos para llegar a cada menu o sub pagina. Tiempo de dmeora promedio de los usuario para llegar a una pagina espesifica.
+Las pruebas se dividen en: nombre de la tarea, hipótesis, preguntas de investigación (realizadas a los usuarios de prueba) y criterios o parámetros de evaluación.
 
-### prueba 3, claridad de menus.
-Tarea: Saber llegar a un lugar espesifico.
-Hipotesis: Si la pagina no es clara sobre que botton lleva a cual lugar de la pagina, un usuario nuevo puede confundirse, gastar tiempo e incluso poodria no usar el servicio debido a un pobre diseño de interface.
-pregunta: "Cuantos intentos te tomo llegar al lugar al que viniste a la pagina?"
-Parametro: Intentos fallidos de los usuarios.
+## Prueba 1. Responsividad del chatbot
+### Tarea del usuario: Hablar con el chatbot.
+- Hipótesis: El usuario querrá que el chatbot no se demore mucho en responder a sus mensajes.
+### Pregunta de investigación: 
+- “¿Crees que el chatbot se demora mucho en enviar una respuesta?”
+Criterio: Tiempo promedio de respuesta del chatbot en milisegundos. En otras aplicaciones, el promedio tiende a ser de 3 a 5 segundos (3000 a 5000 milisegundos).
 
-### prueba 4, llegada de notificaciones del triaje.
-Tarea: Las notificaciones de los eventos de triaje tienen que notificar a los usuarios sobre los eventos de una forma clara, pero poco intrusiva.
-Hipotesis: Los usuarios del triaje no van a quere estar pendientes de este todo el tiempo, pero tampoco les va a gustar que las notificaciones sean intrusivas y no los permitan trabajar.
-Preguntas de investigación: "Cuantas notifcaciones perdidas/no vistas as tenido?" y "Cuantas veces las notificaciones no te an forzado a parar lo que estas haciendo?"
-Parametros: Notificaciones perdidas de los usarios y numero de casos de notificaciones intrusivas. 
+## Prueba 2. Traversabilidad de menús
+
+### Tarea: Entrar y salir de los menús deseados.
+- Hipótesis: Si un usuario utiliza el sistema con frecuencia, una interfaz que tarde demasiado en acceder a un menú o página deseada puede generar una experiencia molesta.
+### Preguntas de investigación:
+
+- “¿Cuánto te demoraste en llegar a la parte de la página a la que querías ir?”
+
+- “¿Cuántos clics hiciste para llegar allí?”
+Parámetros: Número de clics requeridos para acceder a cada menú o subpágina, y tiempo promedio que los usuarios tardan en llegar a una página específica.
+
+## Prueba 3. Claridad de menús
+
+### Tarea: Llegar a un lugar específico dentro de la página.
+- Hipótesis: Si la página no deja claro qué botón lleva a cada sección, un usuario nuevo podría confundirse, perder tiempo o incluso dejar de usar el servicio debido a un mal diseño de interfaz.
+- Pregunta: “¿Cuántos intentos te tomó llegar al lugar al que querías acceder en la página?”
+- Parámetro: Número de intentos fallidos de los usuarios.
+
+## Prueba 4. Llegada de notificaciones del triaje
+
+### Tarea: Verificar que las notificaciones del sistema de triaje informen a los usuarios sobre los eventos de manera clara, pero no intrusiva.
+- Hipótesis: Los usuarios del triaje no querrán estar pendientes del sistema todo el tiempo, pero tampoco apreciarán notificaciones intrusivas que interrumpan su trabajo.
+### Preguntas de investigación:
+
+- “¿Cuántas notificaciones perdidas o no vistas has tenido?”
+
+- “¿Cuántas veces las notificaciones te han obligado a detener lo que estabas haciendo?”
+Parámetros: Número de notificaciones perdidas por los usuarios y cantidad de casos de notificaciones consideradas intrusivas.
