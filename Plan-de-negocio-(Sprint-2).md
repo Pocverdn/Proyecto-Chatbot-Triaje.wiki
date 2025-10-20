@@ -335,3 +335,13 @@ Parámetros: Número de clics requeridos para acceder a cada menú o subpágina,
 
 - “¿Cuántas veces las notificaciones te han obligado a detener lo que estabas haciendo?”
 Parámetros: Número de notificaciones perdidas por los usuarios y cantidad de casos de notificaciones consideradas intrusivas.
+
+### Caso de Prueba
+| **Tester** | **Historia de Usuario (HU)** | **Nombre de la HU** | **Test ID** | **Nombre del Test** | **Precondiciones** | **Paso** | **Acción** | **Resultado Esperado** | **Estatus** | **Comentarios** | **Ambiente** |
+|-------------|-----------------------------|----------------------|--------------|----------------------|---------------------|-----------|-------------|--------------------------|--------------|------------------|---------------|
+| **Kenia Toscano** | HU17 | Obtener información de contacto | **TC-07** | Visualización de la información de contacto de la administradora | El usuario debe haber ingresado correctamente a la plataforma UniBot. | 1 | Ingresar a la plataforma UniBot. | El sistema redirige al usuario a la página de inicio de la plataforma. |  Aprobado | — | Computador – Windows 11 – Microsoft Edge |
+|  |  |  |  |  |  | 2 | Seleccionar el botón “Contacto” en la barra de navegación. | El sistema abre la sección o pantalla “Contacto”. |  Aprobado | — |  |
+|  |  |  |  |  |  | 3 | Verificar que se despliegue la información de contacto. | Se muestra el texto informativo con los siguientes datos: correo electrónico, bloque, oficina, horario de atención, nombre y persona encargada. |  Aprobado | La información se visualiza correctamente y no interfiere con otros componentes del diseño. |  |
+|  |  |  |  |  |  | 4 | Comprobar la ubicación visual del texto. | La información de contacto se encuentra en la parte inferior de la aplicación y mantiene coherencia con el estilo de la interfaz. |  Aprobado | Cumple con los criterios de aceptación definidos. |  |
+
+
