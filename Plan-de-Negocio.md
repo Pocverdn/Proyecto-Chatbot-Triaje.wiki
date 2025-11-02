@@ -254,3 +254,52 @@ La proyección del primer año de operación muestra un crecimiento sostenido ta
 <img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/d5db74bf-229b-4019-bb8c-6361c53eec53" />
 
 En la gráfica se observa la evolución de los ingresos y egresos a lo largo del tiempo, mostrando claramente el punto en el que ambas curvas se cruzan, lo que representa el punto de equilibrio del negocio. Antes de ese cruce, los egresos superan los ingresos, evidenciando una etapa de inversión o pérdida inicial; mientras que después del punto de equilibrio, la curva de ingresos continúa en ascenso y se mantiene por encima de los egresos, indicando que la empresa comienza a generar utilidades. Esta tendencia refleja un crecimiento positivo y una mejora progresiva en la rentabilidad del proyecto.
+
+## 8. Riesgos y Contingencias
+
+En el desarrollo e implementación de UniBot, se han identificado diversos riesgos que podrían afectar la ejecución y el éxito del proyecto. Estos riesgos se agrupan en cinco categorías principales: técnicos, operativos, financieros, de mercado y legales.
+
+### 8.1 Riesgos Técnicos
+- **Descripción:** Limitaciones de integración con Power Apps, Power Automate y otras plataformas externas.
+- **Impacto:** Retrasos en la implementación y reducción de funcionalidades.
+- **Contingencia:**
+  - Realizar pruebas previas en entornos controlados.
+  - Arquitectura modular para facilitar reemplazos.
+  - Capacitación técnica continua al equipo.
+
+### 8.2 Riesgos Operativos
+- **Descripción:** Baja adopción por parte de docentes y administrativos, así como errores en la gestión de datos.
+- **Impacto:** Bajo desempeño del sistema y rechazo por parte de los usuarios.
+- **Contingencia:**
+  - Capacitaciones previas al despliegue.
+  - Soporte técnico en la fase inicial.
+  - Procesos de retroalimentación y mejora continua.
+
+### 8.3 Riesgos Financieros
+- **Descripción:** Dependencia de ingresos por suscripciones y riesgo de no alcanzar clientes proyectados.
+- **Impacto:** Falta de liquidez para operaciones y mejoras futuras.
+- **Contingencia:**
+  - Fondo de reserva para imprevistos.
+  - Planes de pago flexibles.
+  - Búsqueda de alianzas estratégicas.
+
+### 8.4 Riesgos de Mercado
+- **Descripción:** Competencia con plataformas de asistencia ya posicionadas y lenta adopción tecnológica en instituciones públicas.
+- **Impacto:** Disminución de cuota de mercado o retraso en la expansión.
+- **Contingencia:**
+  - Enfoque especializado en sector educativo.
+  - Ofrecer personalización y soporte local.
+  - Marketing institucional con casos de éxito.
+
+### 8.5 Riesgos Legales y de Seguridad de Datos
+- **Descripción:** Posibles vulneraciones a la normativa de protección de datos personales.
+- **Impacto:** Sanciones legales, pérdida de confianza y daños reputacionales.
+- **Contingencia:**
+  - Cumplimiento de la Ley 1581 de 2012.
+  - Implementación de encriptación, autenticación y auditorías periódicas.
+  - Políticas claras de tratamiento de datos.
+
+---
+
+### 8.6 Conclusión
+La identificación temprana de los riesgos permite establecer estrategias preventivas que aseguren la viabilidad del proyecto. UniBot cuenta con planes de contingencia orientados a garantizar la continuidad operativa, la seguridad de la información y la sostenibilidad financiera, mitigando así los factores que podrían afectar su implementación o éxito en el mercado educativo.
