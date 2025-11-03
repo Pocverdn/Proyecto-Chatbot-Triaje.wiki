@@ -34,3 +34,6 @@ Las ventajas que encontramos con el despliegue manual usando EKS
 
 * Escalado horizontal según la demanda.
 * Asegura disponibilidad y tolerancia a fallas.
+
+<img width="1908" height="964" alt="image" src="https://github.com/user-attachments/assets/5a36a6a4-2c16-4034-9856-193836378a27" />
+
