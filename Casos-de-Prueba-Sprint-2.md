@@ -1,3 +1,7 @@
+# Diseño de casos de Pruebas Funcionales
+
+## Casos de Prueba
+
 | Tester            | Historia de usuario | Nombre de la HU              | Test ID | Nombre del Test                     | Precondiciones            | Paso | Acción                                                       | Resultado esperado                                                                 | Estatus   | Comentarios                                                     | Ambientes  |
 |-------------------|--------------------|------------------------------|----------|--------------------------------------|----------------------------|------|---------------------------------------------------------------|------------------------------------------------------------------------------------|------------|-----------------------------------------------------------------|-------------|
 | Sebastián Giraldo | HU6                | Ingresar cuenta institucional | #07      | Login con credenciales correctas     | Cuenta creada              | 1    | Abrir la plataforma Unibot                                   | El usuario ve la pantalla de login                                                | Aprobado   | Ninguno                                                         | Computador |
