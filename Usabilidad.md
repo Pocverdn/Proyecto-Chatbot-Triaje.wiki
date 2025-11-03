@@ -2,8 +2,8 @@
 ## Prueba 2 – Traversabilidad de Menús (Participante: Hugo Alejandro)
 
 # Preguntas:
-# “¿Cuánto te demoraste en llegar a la parte de la página a la que querías ir?”
-# “¿Cuántos clics hiciste para llegar allí?”
+# ¿Cuánto te demoraste en llegar a la parte de la página a la que querías ir?
+# ¿Cuántos clics hiciste para llegar allí?
 
 Respuesta del participante (Hugo):
 
