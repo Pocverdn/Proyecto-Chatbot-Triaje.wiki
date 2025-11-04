@@ -301,13 +301,16 @@ En el desarrollo e implementación de UniBot, se han identificado diversos riesg
 
 ---
 
+# Conclusiones y Viabilidad
 
 
 ### 8.6 Viabilidad
-El proyecto se puede mantener con una capadicidad de computo relativamente limitada. El mayor potencial problema en lo que viene a ser la viabilidad del producto es guardar las cantidades extra de datos que se obtienen de los usuarios. Para solucionar esto se puede o elimitar la cantidad de datos, y borrar los datos menos usados cuando se llege a este limite. A demas de esto la infrastructura ya esta lista, los costos de uso ya se discutieron.
+
+El proyecto se puede mantener con una capacidad de cómputo relativamente limitada. El mayor potencial problema en lo que viene a ser la viabilidad del producto es guardar las cantidades extras de datos que se obtienen de los usuarios. Para solucionar esto se puede o eliminar la cantidad de datos, y borrar los datos menos usados cuando se llegue a este límite. A demás de esto, la infraestructura ya está lista, los costos de uso ya se discutieron.
 
 
 ### 8.7 Conclusión
+
 La identificación temprana de los riesgos permite establecer estrategias preventivas que aseguren la viabilidad del proyecto. UniBot cuenta con planes de contingencia orientados a garantizar la continuidad operativa, la seguridad de la información y la sostenibilidad financiera, mitigando así los factores que podrían afectar su implementación o éxito en el mercado educativo.
 
 
