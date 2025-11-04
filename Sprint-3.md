@@ -19,6 +19,7 @@ Conclusión:
 * Algunos, elementos de QOL deben ser añadidos para mejorar la experiencia de los usuarios.
 * Debemos mejorar la precisión de las respuestas para el usuario.
 
+### Link: https://youtu.be/6cIhrNvgVH8
 
 ## Prueba 2 – Traversabilidad de Menús (Participante: Hugo Alejandro)
 
