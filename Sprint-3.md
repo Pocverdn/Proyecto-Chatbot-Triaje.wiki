@@ -21,7 +21,7 @@
 
 ### Link: https://youtu.be/6cIhrNvgVH8
 
-## Prueba 2 – Traversabilidad de Menús (Participante: Hugo Alejandro)
+## Prueba 2 – Orientación de Menús (Participante: Hugo Alejandro)
 
 ##  Preguntas:
 * ¿Cuánto te demoraste en llegar a la parte de la página a la que querías ir?
