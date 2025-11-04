@@ -1,43 +1,25 @@
-# Despliegue de la aplicación
-
-Nuestro proyecto cuenta con dos despliegues principales:
-
-* La aplicación desarrollada en Power Apps, cuyo despliegue se realiza de manera automática.
-
-* El chatbot, la cual se despliega manualmente por medio de AWS.
-
-## Despliegue en Power Apps
-
-El despliegue de la aplicación en Power Apps se realiza de forma automática mediante las herramientas de la plataforma. Microsoft gestiona el proceso de publicación, por lo que los cambios se actualizan en tiempo real para todos los usuarios, sin requerir intervenciones manuales adicionales.
-
-Los pasos del despliegue se pueden consultar en la documentación de Microsoft: https://learn.microsoft.com/es-es/power-apps/maker/canvas-apps/save-publish-app
-
-Algunas ventajas que encontramos al utilizar el servicio de despliegue automático son:
-
-* Actualización continua según los cambios realizados.
-* Integración con otras herramientas de Microsoft como Outlook o Teams.
-* Entornos controlados para realizar pruebas (Estas fueron muy importantes para los protocolos de usabilidad).
-* El sistema asegura la disponibilidad por lo que garantizamos que el sistema es deplegable.
-
-## Despliegue en chatbot
-
-El despliegue del componente del chatbot se realiza de forma manual utilizando contenedores Docker y el servicio EKS de AWS. Existen un total de cuatro servicios los cuales utilizaremos para la aplicación:
-
-* rabbitmq: se encarga de la gestión de mensajería entre los distintos módulos del sistema.
-* nextjs: contiene la interfaz de usuario desarrollada en Next.js, la cual se comunica con el backend a través del productor.
-* producer: servicio intermedio que gestiona la lógica de envío y recepción de mensajes.
-* worker: servicio encargado de procesar las tareas enviadas por el productor.
-
-Para construir y ejecutar los contenedores se utiliza el siguiente comando: `docker-compose up --build -d`
-
-Las ventajas que encontramos con el despliegue manual usando EKS
-
-* Escalado horizontal según la demanda.
-* Asegura disponibilidad y tolerancia a fallas.
-
-<img width="1908" height="964" alt="image" src="https://github.com/user-attachments/assets/5a36a6a4-2c16-4034-9856-193836378a27" />
-
 # Casos de usabilidad  
+
+## Prueba 1 – Traversabilidad de Menús (Participante: Maximiliano Alvarez)
+
+##  Preguntas:
+##  ¿Crees que el chatbot se demora mucho en enviar una respuesta?
+
+Respuesta del participante (Maximiliano):
+
+"El inicio fue rápido y sencillo, pero la segunda pregunta que realicé fue muy lenta, deberían poner un mensaje de "Pensando..." para saber que la página no se bloqueó"
+
+### Comentario adicional / percepción personal:
+
+"Debería haber compatibilidad con el botón enter, para no estar peleando con el ratón cada vez que quiero hacer una pregunta"
+
+Conclusión:
+
+* El programa debe de ser optimizado para generar las respuestas en un menor tiempo.
+* Algunos, elementos de QOL deben ser añadidos para mejorar la experiencia de los usuarios.
+* Debemos mejorar la precisión de las respuestas para el usuario.
+
+
 ## Prueba 2 – Traversabilidad de Menús (Participante: Hugo Alejandro)
 
 ##  Preguntas:
@@ -53,9 +35,10 @@ Respuesta del participante (Hugo):
 “Algo que se agradece es que visualmente está ordenado — entonces no me toca estar adivinando rutas ni rebuscando dónde está cada cosa. Como todo está agrupado y etiquetado, la navegación se siente natural. Uno simplemente hace clic y ya está.”
 
 Conclusión:
-Hugo percibe la traversabilidad como muy fluida.
-No tuvo barreras cognitivas ni pasos innecesarios.
-Tiempo de llegada corto + pocos clics = navegación “sin fricción”.
+* Hugo percibe la traversabilidad como muy fluida.
+* No tuvo barreras cognitivas ni pasos innecesarios.
+* Tiempo de llegada corto + pocos clics = navegación “sin fricción”.
+
 ### Link: https://youtube.com/shorts/oHj5D0tpGvM 
 
 
@@ -73,7 +56,8 @@ Respuesta del participante:
 “Encontré solo un detalle: hay un botón que casi no se alcanza a ver porque queda muy camuflado con el color del fondo. Funciona, pero visualmente podría mejorarse el contraste o el tamaño para que resalte mejor.”
 
 Conclusión:
-Valeria percibe la claridad de menús como alta, no tuvo problemas para identificar rutas dentro de la interfaz, pero sugiere un ajuste en visibilidad de uno de los botones para mejorar aún más la claridad visual del sistema.
+* Valeria percibe la claridad de menús como alta, no tuvo problemas para identificar rutas dentro de la interfaz, pero sugiere un ajuste en visibilidad de uno de los botones para mejorar aún más la claridad visual del sistema.
+
 ### Link: https://youtube.com/shorts/EklNG9r8yms?feature=share 
 
 ## Prueba 4 – Llegada de Notificaciones del Triaje (Participante: Miguel Ángel Díaz)
@@ -91,7 +75,8 @@ Respuesta del participante:
 “Me pareció muy buena la aplicación en general. Visualmente el diseño está bien logrado y la experiencia es intuitiva. Las notificaciones están integradas de una forma que no molestan, pero sí cumplen su función de informar.”
 
 ### Conclusión:
-Miguel percibe que las notificaciones del sistema llegan a tiempo, cumplen su propósito de informar y no interrumpen la experiencia. Además, no reporta notificaciones perdidas ni un comportamiento intrusivo.
+* Miguel percibe que las notificaciones del sistema llegan a tiempo, cumplen su propósito de informar y no interrumpen la experiencia. Además, no reporta notificaciones perdidas ni un comportamiento intrusivo.
+
 ### Link: https://youtube.com/shorts/yfQUp15brzg?feature=share 
 ### Link: https://youtube.com/shorts/sWOSoG-vGkA 
 
@@ -139,5 +124,44 @@ Registrar un nuevo asunto que quede visible para los usuarios.
 - En Dashboard está disponible el botón Crear Asunto. 
 <img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/164713ab-e414-4429-9634-d5a47f6a41ed" />
 <img width="1919" height="229" alt="image" src="https://github.com/user-attachments/assets/2de6d424-8083-45c5-9bb8-f76ad02bb36e" />
+
+# Despliegue de la aplicación
+
+Nuestro proyecto cuenta con dos despliegues principales:
+
+* La aplicación desarrollada en Power Apps, cuyo despliegue se realiza de manera automática.
+
+* El chatbot, la cual se despliega manualmente por medio de AWS.
+
+## Despliegue en Power Apps
+
+El despliegue de la aplicación en Power Apps se realiza de forma automática mediante las herramientas de la plataforma. Microsoft gestiona el proceso de publicación, por lo que los cambios se actualizan en tiempo real para todos los usuarios, sin requerir intervenciones manuales adicionales.
+
+Los pasos del despliegue se pueden consultar en la documentación de Microsoft: https://learn.microsoft.com/es-es/power-apps/maker/canvas-apps/save-publish-app
+
+Algunas ventajas que encontramos al utilizar el servicio de despliegue automático son:
+
+* Actualización continua según los cambios realizados.
+* Integración con otras herramientas de Microsoft como Outlook o Teams.
+* Entornos controlados para realizar pruebas (Estas fueron muy importantes para los protocolos de usabilidad).
+* El sistema asegura la disponibilidad por lo que garantizamos que el sistema es deplegable.
+
+## Despliegue en chatbot
+
+El despliegue del componente del chatbot se realiza de forma manual utilizando contenedores Docker y el servicio EKS de AWS. Existen un total de cuatro servicios los cuales utilizaremos para la aplicación:
+
+* rabbitmq: se encarga de la gestión de mensajería entre los distintos módulos del sistema.
+* nextjs: contiene la interfaz de usuario desarrollada en Next.js, la cual se comunica con el backend a través del productor.
+* producer: servicio intermedio que gestiona la lógica de envío y recepción de mensajes.
+* worker: servicio encargado de procesar las tareas enviadas por el productor.
+
+Para construir y ejecutar los contenedores se utiliza el siguiente comando: `docker-compose up --build -d`
+
+Las ventajas que encontramos con el despliegue manual usando EKS
+
+* Escalado horizontal según la demanda.
+* Asegura disponibilidad y tolerancia a fallas.
+
+<img width="1908" height="964" alt="image" src="https://github.com/user-attachments/assets/5a36a6a4-2c16-4034-9856-193836378a27" />
 
 
