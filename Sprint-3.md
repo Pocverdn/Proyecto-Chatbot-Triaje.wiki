@@ -81,6 +81,11 @@
 ### Link: https://youtube.com/shorts/yfQUp15brzg?feature=share 
 ### Link: https://youtube.com/shorts/sWOSoG-vGkA 
 
+# Manual de usuario
+
+### Manual de la plataforma: https://drive.google.com/file/d/1bQaeK9h8yvNFbknS0eoCbXMhGjjkQYv2/view?usp=sharing
+### Manual del chatbot: https://drive.google.com/file/d/1qNmD0J3PZpXdwZWi4i5Ofimm5VInb_VP/view?usp=sharing
+
 # Pruebas automáticas
 ## Caso de Prueba – Responder Asunto (Administrador)
 
