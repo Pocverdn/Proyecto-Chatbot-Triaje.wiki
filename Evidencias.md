@@ -73,3 +73,27 @@ Reunión hecha con la clienta, para acordar los avances y pedir su opinión refe
 ![kelly](https://github.com/user-attachments/assets/d98549e3-5a9f-41ad-b886-73a55a7806a6)
 
 ### [link del video](https://teams.microsoft.com/l/meetingrecap?driveId=b%21uWWr93JYG0O9jZfYsgdq_maC23q-4MFMvSDTMfZICFLEyJNkU9_3SKWSySON2fjl&driveItemId=016KNU2M5UBV3GULBDNZBYNESVRRRXCNVZ&sitePath=https%3A%2F%2Feafit-my.sharepoint.com%2F%3Av%3A%2Fg%2Fpersonal%2Fssanchezc5_eafit_edu_co%2FEbQNdmosI25DhpJVjGNxNrkBtlgqrdktR8wzhXrUqJnp7g&fileUrl=https%3A%2F%2Feafit-my.sharepoint.com%2F%3Av%3A%2Fg%2Fpersonal%2Fssanchezc5_eafit_edu_co%2FEbQNdmosI25DhpJVjGNxNrkBtlgqrdktR8wzhXrUqJnp7g&iCalUid=040000008200E00074C5B7101A82E00800000000C354CFC68E32DC01000000000000000010000000E85D4AB37849C14D98E030D7BEB3E972&threadId=19%3Ameeting_OTAwMjhmNjgtMGZlNS00MGMwLTlkYWItYjMzNTM5NDMyYzkw%40thread.v2&organizerId=c944c761-ffe0-47ce-b97d-8a7d75843dc0&tenantId=99f7b55e-9cbe-467b-8143-919782918afb&callId=177f5bb6-3e7a-470d-a5b2-bdb3ea316ddd&threadType=Meeting&meetingType=Scheduled&subType=RecapSharingLink_RecapChiclet)
+
+
+# Evidencias Sprint 3
+
+### Reunión 1 (14/10/2025)
+
+Reunión presencial para discutir las correcciones hechas despues de la presentación del sprint 2, adicionalmente realizamos la coordinación de los equipos para cada HU, repartimos fechas, casos de pruebas y tareas necesarias para llevar a cabo el sprint 3. Las HU, están dentro de la wiki sprint 3.
+
+![Imagen de WhatsApp 2025-10-14 a las 15 24 42_c1ebdd90](https://github.com/user-attachments/assets/f3ec7e99-2318-46fb-9ba1-4efd41948bdd)
+
+
+### Reunión 2 (19/10/2025)
+
+Reunión en la que se acordó que parte de la sección teórica (Pruebas automáticas, plan de negocio, protocolos de pruebas) corresponde a cada miembro, el resultado de esta reunión quedo de la siguiente manera:
+
+* Kenia: Pruebas Automáticas de software, Manual de usuarios, pruebas de usabilidad
+* Samuel: Plan de negocio, Manual de usuarios
+* Sebastián: Plan de negocio
+* Maximiliano: Despliegue, Pruebas Automáticas de software
+* Santiago: Despliegue, pruebas de usabilidad
+
+![22](https://github.com/user-attachments/assets/511a6b2c-19a6-4872-9432-92f31901c8c9)
+
+
