@@ -43,7 +43,7 @@
 ### Link: https://youtube.com/shorts/oHj5D0tpGvM 
 
 
-#  Prueba 3 – Claridad de Menús (Participante: Valeria )
+##  Prueba 3 – Claridad de Menús (Participante: Valeria )
 
 ##  Pregunta:
 * ¿Cuántos intentos te tomó llegar al lugar al que querías acceder en la página?
