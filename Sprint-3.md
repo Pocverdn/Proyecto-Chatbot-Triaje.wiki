@@ -131,6 +131,17 @@ Registrar un nuevo asunto que quede visible para los usuarios.
 <img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/164713ab-e414-4429-9634-d5a47f6a41ed" />
 <img width="1919" height="229" alt="image" src="https://github.com/user-attachments/assets/2de6d424-8083-45c5-9bb8-f76ad02bb36e" />
 
+## Caso de Prueba – Comenzar chat con LLM
+
+### Precondiciones:
+
+- Existe usuario
+
+- App Desplegada
+
+<img width="1419" height="454" alt="image" src="https://github.com/user-attachments/assets/963d0594-8314-4d13-b955-760dcde00137" />
+
+
 # Despliegue de la aplicación
 
 Nuestro proyecto cuenta con dos despliegues principales:
