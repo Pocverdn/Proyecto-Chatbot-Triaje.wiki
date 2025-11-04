@@ -56,7 +56,7 @@ Conclusión:
 Hugo percibe la traversabilidad como muy fluida.
 No tuvo barreras cognitivas ni pasos innecesarios.
 Tiempo de llegada corto + pocos clics = navegación “sin fricción”.
-### Link: 
+### Link: https://youtube.com/shorts/oHj5D0tpGvM 
 
 
 #  Prueba 3 – Claridad de Menús (Participante: Valeria )
@@ -74,7 +74,26 @@ Respuesta del participante:
 
 Conclusión:
 Valeria percibe la claridad de menús como alta, no tuvo problemas para identificar rutas dentro de la interfaz, pero sugiere un ajuste en visibilidad de uno de los botones para mejorar aún más la claridad visual del sistema.
-### Link: 
+### Link: https://youtube.com/shorts/EklNG9r8yms?feature=share 
+
+## Prueba 4 – Llegada de Notificaciones del Triaje (Participante: Miguel Ángel Díaz)
+
+### Preguntas:
+- ¿Cuántas notificaciones perdidas o no vistas has tenido?
+- ¿Cuántas veces las notificaciones te han obligado a detener lo que estabas haciendo?
+
+Respuesta del participante:
+
+“En mi caso, no tuve notificaciones perdidas. Todas me aparecieron en el momento correcto. Además, las notificaciones no se sintieron intrusivas; no me bloquearon la pantalla ni me obligaron a detener lo que estaba haciendo. Simplemente aparecían y yo las veía de inmediato cuando llegaban.”
+
+### Comentario adicional del participante:
+
+“Me pareció muy buena la aplicación en general. Visualmente el diseño está bien logrado y la experiencia es intuitiva. Las notificaciones están integradas de una forma que no molestan, pero sí cumplen su función de informar.”
+
+### Conclusión:
+Miguel percibe que las notificaciones del sistema llegan a tiempo, cumplen su propósito de informar y no interrumpen la experiencia. Además, no reporta notificaciones perdidas ni un comportamiento intrusivo.
+### Link: https://youtube.com/shorts/yfQUp15brzg?feature=share 
+### Link: https://youtube.com/shorts/sWOSoG-vGkA 
 
 # Pruebas automáticas
 ## Caso de Prueba – Responder Asunto (Administrador)
