@@ -1,6 +1,6 @@
 # Casos de usabilidad  
 
-## Prueba 1 – Traversabilidad de Menús (Participante: Maximiliano Alvarez)
+## Prueba 1 – Responsividad del chatbot (Participante: Maximiliano Alvarez)
 
 ##  Preguntas:
 * ¿Crees que el chatbot se demora mucho en enviar una respuesta?
