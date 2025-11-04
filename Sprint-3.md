@@ -174,7 +174,7 @@ El despliegue del componente del chatbot se realiza de forma manual utilizando c
 
 Para construir y ejecutar los contenedores se utiliza el siguiente comando: `docker-compose up --build -d`
 
-Las ventajas que encontramos con el despliegue manual usando EKS
+Las ventajas que encontramos con el despliegue manual usando contenedores
 
 * Escalado horizontal según la demanda.
 * Asegura disponibilidad y tolerancia a fallas.
