@@ -97,3 +97,9 @@ Reunión en la que se acordó que parte de la sección teórica (Pruebas automá
 ![22](https://github.com/user-attachments/assets/511a6b2c-19a6-4872-9432-92f31901c8c9)
 
 
+### Reunión 3 (04/11/2025)
+
+Reunión hecha con Kelly poco después de la presentación del sprint 3, se mostro el producto además de recibir retro alimentación. Quedamos en realizar una ultima prueba de usabilidad.
+
+Link: https://eafit-my.sharepoint.com/:v:/g/personal/ssanchezc5_eafit_edu_co/Ebcg2Rcw9FtBoPEcYU6-SGoBajHJPluohIyU3bJ_Pkkyzw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=Q30luq
+
