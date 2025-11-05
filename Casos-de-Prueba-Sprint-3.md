@@ -20,3 +20,71 @@
 | Sebastián Giraldo | HU19               | Responder encuesta de satisfacción      | #05     | Enlace de encuesta en notificación          | Caso respondido                  | 2    | Hacer clic en el enlace de la encuesta                    | El enlace redirige correctamente a la encuesta activa                                                   | Aprobado  | Ninguno                                          | Computador |
 | Sebastián Giraldo | HU21               | Ver estado del proceso                  | #03     | Consultar estado del proceso                | Usuario logueado con casos previos | 1    | Acceder a la sección “Mis procesos”                      | Se muestra la lista de procesos creados por el usuario con sus estados actuales                         | Aprobado  | Ninguno                                          | Computador |
 | Sebastián Giraldo | HU21               | Ver estado del proceso                  | #03     | Consultar estado del proceso                | Usuario logueado con casos previos | 2    | Seleccionar un proceso para revisar detalles             | Se visualiza correctamente el estado (“En espera” o “Respondido”) del caso seleccionado                 | Aprobado  | Validar actualización dinámica del estado        | Computador |
+
+# 🐞 Reporte de Errores – Plataforma Unibot
+
+**Proyecto:** Unibot  
+**Tester:** Sebastián Giraldo  
+**Fecha:** _(colocar fecha)_  
+
+---
+
+## Error 1 — Fallo intermitente en notificación al estudiante
+
+**ID del Error:** BUG-005  
+**Historia de Usuario:** HU14 – Responder procesos  
+**Caso de Prueba:** #10 – Enviar respuesta a proceso  
+
+**Descripción:**  
+Aunque el sistema actualiza el estado del proceso a “Respondido”, se evidencian casos donde el correo de notificación al estudiante no llega o presenta un retraso significativo.
+
+**Resultado Esperado:**  
+El estudiante debe recibir el correo inmediatamente junto con la actualización del estado del proceso.
+
+**Resultado Obtenido:**  
+El estado cambia correctamente, pero el correo no siempre llega o llega tarde.
+
+**Impacto:** Alto  
+**Severidad:** Alta  
+**Estado:** Pendiente por corrección  
+
+**Observaciones:**  
+Revisar configuración SMTP/servicio de notificaciones y validar logs de correo.
+
+---
+
+## Error 2 — Correo a administradora llega como spam o con asunto vacío
+
+**ID del Error:** BUG-006  
+**Historia de Usuario:** HU18 – Notificación a administradora  
+**Caso de Prueba:** #06 – Notificación automática al crear caso  
+
+**Descripción:**  
+Cuando el estudiante crea un proceso, el correo de notificación a la administradora se envía, pero en algunos casos se marca como spam o llega sin asunto.
+
+**Resultado Esperado:**  
+Correo visible e inmediato con asunto e información clara.
+
+**Resultado Obtenido:**  
+Correo llega a spam o con asunto vacío, afectando la notificación efectiva.
+
+**Impacto:** Medio  
+**Severidad:** Media  
+**Estado:** Pendiente por corrección  
+
+**Observaciones:**  
+Verificar políticas de correo corporativo (SPF, DKIM, DMARC) y formato del asunto.
+
+---
+
+## Resumen
+
+| ID | Descripción breve | Severidad | Estado |
+|---|-------------------|-----------|--------|
+| BUG-005 | Estudiante no recibe correo de respuesta | Alta | Pendiente |
+| BUG-006 | Notificación a administradora llega como spam o sin asunto | Media | Pendiente |
+
+---
+
+**Fin del reporte**
+
