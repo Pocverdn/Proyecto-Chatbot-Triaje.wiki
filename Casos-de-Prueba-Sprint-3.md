@@ -21,7 +21,7 @@
 | Sebastián Giraldo | HU21               | Ver estado del proceso                  | #03     | Consultar estado del proceso                | Usuario logueado con casos previos | 1    | Acceder a la sección “Mis procesos”                      | Se muestra la lista de procesos creados por el usuario con sus estados actuales                         | Aprobado  | Ninguno                                          | Computador |
 | Sebastián Giraldo | HU21               | Ver estado del proceso                  | #03     | Consultar estado del proceso                | Usuario logueado con casos previos | 2    | Seleccionar un proceso para revisar detalles             | Se visualiza correctamente el estado (“En espera” o “Respondido”) del caso seleccionado                 | Aprobado  | Validar actualización dinámica del estado        | Computador |
 
-# 🐞 Reporte de Errores – Plataforma Unibot
+# Reporte de Errores – Plataforma Unibot
 
 **Proyecto:** Unibot  
 **Tester:** Sebastián Giraldo  
