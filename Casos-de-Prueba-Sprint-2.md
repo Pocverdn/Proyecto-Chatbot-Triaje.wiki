@@ -27,3 +27,64 @@
 | Sebastián Giraldo | HU23               | Llenar triaje inteligente     | #15      | Registrar solicitud de triaje         | Ninguna                    | 3    | No completar campos obligatorios y enviar                    | El sistema bloquea el envío y muestra mensaje de validación                       | Aprobado   | Ninguno                                                         | Computador |
 | Sebastián Giraldo | HU23               | Llenar triaje inteligente     | #15      | Registrar solicitud de triaje         | Ninguna                    | 4    | Adjuntar documentos y enviar                                 | Los archivos se guardan correctamente y pueden ser accedidos                      | Aprobado   | Validar acceso a archivos posteriormente                       | Computador |
 | Sebastián Giraldo | HU23               | Llenar triaje inteligente     | #15      | Registrar solicitud de triaje         | Ninguna                    | 5    | No aceptar tratamiento de datos y enviar                     | El sistema no permite enviar la solicitud                                         | Aprobado   | Ninguno                                                         | Computador |
+
+# Reporte de Validación – Plataforma Unibot
+
+**Proyecto:** Unibot  
+**Tester:** Sebastián Giraldo  
+
+---
+
+## Resumen General
+
+| Estado | Cantidad |
+|---|---|
+| Casos ejecutados | 19 |
+| Casos aprobados | 19 |
+| Casos reprobados | 0 |
+| Observaciones | 1 |
+
+La funcionalidad probada corresponde a módulos clave como autenticación, creación y modificación de asuntos, asignación de atributos (prioridad, etiquetas), dashboard administrativo y triaje inteligente.
+
+No se identificaron fallas funcionales durante las pruebas.
+
+---
+
+## Funcionalidades Validadas
+
+| Módulo | Resultado | Observación |
+|---|---|---|
+Login institucional | ✅ Correcto | Manejo adecuado de credenciales correctas e incorrectas |
+Asignar nivel de importancia | ✅ Correcto | Confirmación visual recomendada para mejor UX |
+Crear nuevo asunto | ✅ Correcto | Mensajes de validación funcionan |
+Asignar etiquetas | ✅ Correcto | Filtrado recomendado para futura validación |
+Modificar asuntos | ✅ Correcto | Datos se actualizan correctamente |
+Dashboard administrador | ✅ Correcto | Gráficos y botones funcionales |
+Triaje inteligente | ✅ Correcto | Validaciones completas y manejo de archivos |
+
+---
+
+## Observación General (sin impacto crítico)
+
+**ID:** OBS-004  
+**Funcionalidad:** Etiquetas - HU13  
+**Descripción:**  
+Se recomienda validar el funcionamiento de filtrado por etiquetas en futuras pruebas, asegurando que las etiquetas asignadas sean visibles como criterio de búsqueda.
+
+**Severidad:** Baja  
+**Impacto:** Usabilidad / Validación futura  
+**Estado:** Recomendación  
+
+---
+
+## Conclusión
+
+El sistema cumple con los criterios funcionales evaluados según los casos de prueba ejecutados.  
+No se identificaron defectos en esta ronda.
+
+> La plataforma se encuentra estable para continuar pruebas adicionales o pasar a ambiente superior.
+
+---
+
+**Fin del reporte**
+
