@@ -22,3 +22,5 @@ Las pruebas automáticas del Sprint 2 y 3 se encuentran dentro de la wiki del pr
 Los casos de usabilidad del Sprint 2 y 3 se encuentran dentro de la wiki del proyecto; a continuación tendrá el link:
 
 * [Casos de usabilidad](https://github.com/Pocverdn/Proyecto-Chatbot-Triaje/wiki/Casos-de-usabilidad)
+
+**Durante este sprint no se realizó ningún cambio al proyecto por lo que no hay pruebas o evidencia de reuniones.**
