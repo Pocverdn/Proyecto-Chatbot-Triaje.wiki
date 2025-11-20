@@ -25,6 +25,10 @@ Los casos de usabilidad del Sprint 2 y 3 se encuentran dentro de la wiki del pro
 
 **Durante este sprint no se realizó ningún cambio al proyecto por lo que no hay pruebas o evidencia de reuniones.**
 
+# Reportes finales (Pruebas de usabilidad)
+
+* [Link PDFs](https://drive.google.com/drive/folders/1E2audOWr12c-vt4dGV4CziaZhbfZ8pIm?usp=sharing)
+
 # Link del producto de software
 
 * [Link del producto](https://apps.powerapps.com/play/e/default-99f7b55e-9cbe-467b-8143-919782918afb/a/532b2ca2-1f05-49ca-8c81-f7e5de952fb3?tenantId=99f7b55e-9cbe-467b-8143-919782918afb&hint=de1bc459-4952-4b59-a3eb-8b7e693c7040&source=sharebutton&sourcetime=1763600886193)
